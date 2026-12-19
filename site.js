@@ -72,7 +72,7 @@ function chromeUI(){
  $('footer').innerHTML=`<div class="wrap bottom"><span>© SeongHyun Ji</span><a href="#profile">${t('맨 위로','Back to top')} ↑</a></div>`;
 }
 function work(p){
- const covers={printed:['h24','h246'],gripper:['open','closed'],aluminum:['legsAngle'],mobile:['mobileBuilt'],cargo:['cargoAssembly']};
+ const covers={printed:['h24','h246'],gripper:['open','closed'],aluminum:[p.cover,'v2'],mobile:['mobileBuilt'],cargo:['cargoAssembly']};
  const files=covers[p.id]||[p.cover];
  return `<a class="work w-${p.id}" href="#work/${p.id}"><div class="photo">${files.map(k=>`<img src="${src(k)}" loading="lazy" alt="">`).join('')}</div>
  <div class="work-info"><time>${date(p)}</time><h3>${tr(p.title)} ${icon('up')}</h3><p>${tr(p.summary)}</p></div></a>`;
