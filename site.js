@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const get=k=>{try{return localStorage.getItem('sj-'+k)}catch{}},save=(k,v)=>{try{localStorage.setItem('sj-'+k,v)}catch{}};
 let en=get('pine-lang')==='en', dark=get('pine-mode')==='dark',photos=[],current=0;
-const t=(a,b)=>en?b:a, tr=a=>a[+en], num=i=>String(i+1).padStart(2,'0'), src=k=>'assets/'+k+'.webp';
+const t=(a,b)=>en?b:a, tr=a=>a[+en], num=i=>String(i+1).padStart(2,'0'), src=k=>'assets/'+k+(k.endsWith('.png')?'':'.webp');
 const paths={
 search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',arrow:'M4 12h16m-6-6 6 6-6 6',up:'M6 18 18 6M6 6h12v12',down:'M12 3v16m-6-6 6 6 6-6',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',back:'M21 12H4l6-6M4 12l6 6',
 moon:'M21 14A9.4 9.4 0 0 1 10 3 9 9 0 1 0 21 14Z',sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M18 18l1 1M5 19l1-1M18 6l1-1',close:'M5 5l14 14M19 5 5 19',menu:'M3 6h18M3 12h18M3 18h18',plus:'M12 4v16M4 12h16',mail:'M3 5h18v14H3zM3 6l9 7 9-7',
@@ -74,9 +74,7 @@ function chromeUI(){
 }
 function work(p){
  const files=Array.isArray(p.cover)?p.cover:[p.cover];
- const cover=p.coverText
-  ? `<div aria-hidden="true" class="cover-type">${p.coverText[0]}<br><span>×</span> ${p.coverText[1]}</div>`
-  : files.map(k=>`<img src="${src(k)}" loading="lazy" alt="">`).join('');
+ const cover=files.map(k=>`<img src="${src(k)}" loading="lazy" alt="">`).join('');
  return `<a class="work w-${p.id}" href="#work/${p.id}"><div class="photo">${cover}</div>
  <div class="work-info"><time>${date(p)}</time><h3>${tr(p.title)} ${icon('up')}</h3><p>${tr(p.summary)}</p></div></a>`;
 }

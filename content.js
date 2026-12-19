@@ -1194,8 +1194,7 @@ const projects = [
       "Samsung Electronics · Robot vacuum design"
     ],
     "date": "2025.11 — 2026.06",
-    "cover": [],
-    "coverText": ["Samsung Electronics", "Hanyang ERICA"],
+    "cover": "samsung.png",
     "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "SolidWorks", "기구설계"],
     "summary": [
       "디자인 전공 팀원들과 로봇청소기 콘셉트를 제안하고, 각 기능을 구현할 기구를 SolidWorks로 설계했습니다.",
