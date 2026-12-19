@@ -1188,6 +1188,51 @@ const projects = [
     ]
   },
   {
+    "id": "samsung",
+    "title": [
+      "삼성전자 산학협력 · 차세대 로봇청소기",
+      "Samsung Electronics · Robot vacuum design"
+    ],
+    "date": "2025.11 — 2026.06",
+    "cover": [],
+    "coverText": ["Samsung Electronics", "Hanyang ERICA"],
+    "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "SolidWorks", "기구설계"],
+    "summary": [
+      "디자인 전공 팀원들과 로봇청소기 콘셉트를 제안하고, 각 기능을 구현할 기구를 SolidWorks로 설계했습니다.",
+      "I worked with design students on a robot vacuum concept and used SolidWorks to design mechanisms for the proposed features."
+    ],
+    "lead": [
+      "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 저희 팀은 사용자가 청소할 때 겪는 불편을 조사하고, 이를 바탕으로 차세대 로봇청소기 콘셉트를 제안했습니다.",
+      "Our team studied the difficulties people faced while cleaning and proposed a next-generation robot vacuum concept. The project was a collaboration between Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division."
+    ],
+    "role": [
+      "콘셉트 공동 기획, SolidWorks 기구설계, 기술적 구현 가능성 검토",
+      "Concept development, mechanical design in SolidWorks and feasibility assessment"
+    ],
+    "sections": [
+      [
+        ["사용자 의견을 바탕으로 한 기획", "From user interviews to a design brief"],
+        [
+          "팀에서 진행한 인터뷰와 기존 제품에 대한 사용자 의견을 바탕으로 청소 과정에서 불편이 생기는 상황을 정리했습니다. 저는 기존 로봇청소기의 구조와 작동 방식을 조사하고, 디자인 전공 팀원들과 어떤 기능이 그 불편을 줄일 수 있을지 논의했습니다.",
+          "We reviewed interviews and feedback on existing products to identify where people ran into problems while cleaning. I studied how existing robot vacuums worked and discussed possible features with the design students on our team."
+        ],
+        []
+      ],
+      [
+        ["기구설계와 구현 가능성 검토", "Mechanical design and feasibility"],
+        [
+          "제안한 기능이 작동하려면 어떤 움직임이 필요한지 정리하고, 그 움직임을 만드는 기구를 SolidWorks로 설계했습니다. 설계안을 바탕으로 각 기능을 실제로 구현할 수 있는지 검토했습니다.",
+          "I identified the motions each proposed feature required and designed mechanisms in SolidWorks to produce them. I used those designs to assess whether each feature was technically feasible."
+        ],
+        []
+      ]
+    ],
+    "disclosure": [
+      "협력 과제의 기밀 유지를 위해 세부 콘셉트, 설계 도면과 시험 자료는 공개하지 않습니다.",
+      "To protect confidential project information, I have omitted specific concepts, engineering drawings and test materials."
+    ]
+  },
+  {
     "id": "gripper",
     "group": 2,
     "short": "Gripper",

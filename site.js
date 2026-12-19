@@ -13,7 +13,7 @@ const icon=name=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[n
 const github='https://github.com/seonghyunji',email='yy1526ach@hanyang.ac.kr';
 const label=x=>`<div class="eyebrow">${x}</div>`;
 const btn=(key,name,hint,cls='')=>`<button class="ib ${cls}" data-act="${key}" aria-label="${hint}" title="${hint}">${icon(name)}</button>`;
-const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf">${icon('download')}${t('영문 CV','Download CV')}</a>`;
+const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=3">${icon('download')}${t('영문 CV','Download CV')}</a>`;
 const git=()=>`<a class="ib git" aria-label="GitHub" title="GitHub" href="${github}" target="_blank" rel="noopener">${icon('github')}</a>`;
 const date=p=>p.date+(p.ongoing?t(' 현재',' Present'):'');
 const shot=(photo,j)=>`<button class="shot" aria-label="${photo[1+Number(en)]}" data-photo="${j}"><span class="frame" data-file="${photo[0]}"><img loading="lazy" src="${src(photo[0])}" alt="${photo[1+Number(en)]}">${icon('plus')}</span><span>${photo[1+Number(en)]}</span></button>`;
@@ -44,6 +44,7 @@ function article(p){
  ${label(date(p))}<h1>${tr(p.title)}</h1>
  <p class="lead">${tr(p.lead)}</p><div class="responsibility"><b>${t('담당한 일','My role')}</b>${tr(p.role)}</div>
  ${p.sections.map(section=>projectSection(p.id,section)).join('')}
+ ${p.disclosure?`<p class="disclosure">${tr(p.disclosure)}</p>`:''}
  <a class="next-project" href="${next?"#work/"+next.id:"#projects"}"><small>${next?t('다음 프로젝트','Next project'):t('목록으로','Back to')}</small><strong>${next?tr(next.title):t("전체 프로젝트","All projects")}</strong>${icon('arrow')}</a></article>`;
 }
 function find(){
@@ -73,7 +74,10 @@ function chromeUI(){
 }
 function work(p){
  const files=Array.isArray(p.cover)?p.cover:[p.cover];
- return `<a class="work w-${p.id}" href="#work/${p.id}"><div class="photo">${files.map(k=>`<img src="${src(k)}" loading="lazy" alt="">`).join('')}</div>
+ const cover=p.coverText
+  ? `<div aria-hidden="true" class="cover-type">${p.coverText[0]}<br><span>×</span> ${p.coverText[1]}</div>`
+  : files.map(k=>`<img src="${src(k)}" loading="lazy" alt="">`).join('');
+ return `<a class="work w-${p.id}" href="#work/${p.id}"><div class="photo">${cover}</div>
  <div class="work-info"><time>${date(p)}</time><h3>${tr(p.title)} ${icon('up')}</h3><p>${tr(p.summary)}</p></div></a>`;
 }
 function home(){
