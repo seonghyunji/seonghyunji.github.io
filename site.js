@@ -13,7 +13,7 @@ const icon=name=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[n
 const github='https://github.com/seonghyunji',email='yy1526ach@hanyang.ac.kr';
 const label=x=>`<div class="eyebrow">${x}</div>`;
 const btn=(key,name,hint,cls='')=>`<button class="ib ${cls}" data-act="${key}" aria-label="${hint}" title="${hint}">${icon(name)}</button>`;
-const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=5">${icon('download')}${t('영문 CV','Download CV')}</a>`;
+const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=8">${icon('download')}${t('영문 CV','Download CV')}</a>`;
 const git=()=>`<a class="ib git" aria-label="GitHub" title="GitHub" href="${github}" target="_blank" rel="noopener">${icon('github')}</a>`;
 const date=p=>p.date+(p.ongoing?t(' 현재',' Present'):'');
 const shot=(photo,j)=>`<button class="shot" aria-label="${photo[1+Number(en)]}" data-photo="${j}"><span class="frame" data-file="${photo[0]}"><img loading="lazy" src="${src(photo[0])}" alt="${photo[1+Number(en)]}">${icon('plus')}</span><span>${photo[1+Number(en)]}</span></button>`;
@@ -111,7 +111,7 @@ function home(){
    ${rows([['2022.03 – 2028.02',t('한양대학교 ERICA 로봇공학과 학사 과정 · 졸업 예정','B.S. in Robotics Engineering, Hanyang University ERICA (expected)')]])}
    <div id="awards"><h3>${t('팀 수상','Team awards')}</h3>
    ${rows([['2026.07',t('ICROS IDEA 경진대회 우수상','ICROS IDEA Competition · Excellence Award')],['2026.02',t('Korea RoboCup Open 휴머노이드 축구 Adult Size 2위','Korea RoboCup Open · Humanoid Soccer, Adult Size · 2nd place')],['2025.11',t('SHARE Challenge 최우수상','SHARE Challenge · Top Excellence Award')]])}
-   <h3>${t('로봇공학과 학생회','Robotics Engineering Student Council')}</h3>${rows([['2026.01 – 12',t('학생회장','President')],['2025.03 – 12',t('기획부 차장','Deputy Head of Planning')],['2022.03 – 12',t('기획부 부원','Planning Division Member')]])}</div>
+   <h3>${t('로봇공학과 학생회','Robotics Engineering Student Council')}</h3>${rows([['2026.01 – 12',t('제13대 로봇공학과 학생회장','13th President of the Robotics Engineering Student Council')],['2025.03 – 12',t('기획부 차장','Deputy Head of Planning')],['2022.03 – 12',t('기획부 부원','Planning Division Member')]])}</div>
   </div>
  </div></section>
  <section class="major" id="contact"><div class="wrap split"><h2>Contact</h2>

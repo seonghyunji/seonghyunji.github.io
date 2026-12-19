@@ -1196,8 +1196,8 @@ const projects = [
     "cover": "samsung.png",
     "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "기구설계"],
     "summary": [
-      "산업디자인학부생 3명과 차세대 로봇청소기를 기획했습니다. 저는 기구설계를 맡고, 시험 장치를 직접 만들어 시제품의 청소 성능을 비교했습니다.",
-      "I worked with three industrial design students on a next-generation robot vacuum. I designed the mechanisms, built a test rig and ran tests to compare cleaning performance."
+      "산업디자인학부생 3명과 차세대 로봇청소기를 기획했습니다. 저는 기구설계를 맡고, 시험 장치를 직접 만들어 여러 시제품의 청소 성능을 비교했습니다.",
+      "I worked with three industrial design students on a next-generation robot vacuum. I designed mechanisms, built a test rig and compared the cleaning performance of several prototypes."
     ],
     "lead": [
       "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 산업디자인학부생 3명과 로봇공학과 학부생인 제가 한 팀을 이뤘습니다. 산업디자인 전공 교수님의 지도 아래 저희 네 명은 차세대 로봇청소기 콘셉트를 기획하고 제안했습니다.",
@@ -1226,10 +1226,18 @@ const projects = [
         []
       ],
       [
-        ["시험 장치 제작과 청소 성능 비교", "Building a test rig and comparing cleaning performance"],
+        ["시제품을 같은 조건에서 비교하기 위한 시험 장치", "Building a test rig for consistent comparisons"],
         [
-          "제가 각 기구의 구현 가능성을 검토한 뒤, 팀은 일부 아이디어를 시제품으로 만들었습니다. 저는 시제품의 청소 성능을 같은 조건에서 비교할 수 있도록 시험 장치를 직접 제작하고 시험을 진행했습니다. 최종 발표에서는 사용자가 겪는 불편과 이를 해결하기 위해 제안한 기구의 작동 원리를 설명했습니다.",
-          "I checked whether each mechanism could produce the intended motion. Our team built prototypes for selected ideas. I built the test rig and ran the cleaning tests under the same conditions so we could compare the results. In our final presentation, we explained how each mechanism addressed a problem users had reported."
+          "초기 시험에서는 시제품을 손으로 움직일 때마다 누르는 힘과 이동 속도가 달라졌습니다. 이 때문에 설계 차이가 청소 성능에 미치는 영향을 판단하기 어려웠습니다. 저는 이런 편차를 줄이기 위해 시험 장치를 직접 제작하고, 같은 조건에서 여러 시제품의 청소 성능을 비교했습니다.",
+          "When we moved the prototypes by hand, the pressure and speed varied from one pass to the next. That made it hard to tell whether differences in the residue left on the floor came from the design or the way we ran the test. I built a test rig to reduce that variation and ran the tests to compare the prototypes."
+        ],
+        []
+      ],
+      [
+        ["시험 결과를 반영한 설계 선택", "Using test results to narrow down the designs"],
+        [
+          "팀은 초기 시험에서 청소 성능이 좋았던 설계안을 추려 바닥에 말라붙은 얼룩도 지울 수 있는지 시험했습니다. 얼룩이 얼마나 남았는지, 바닥에서 떼어 낸 오염물이 제대로 회수되는지 살펴봤습니다. 이 결과를 바탕으로 최종 제안에 담을 설계 방향을 정했습니다.",
+          "We selected the designs that cleaned well in the initial tests and tested them again on dried-on stains. We checked both what remained on the floor and whether the prototype collected the material it removed. These observations guided the design direction we presented."
         ],
         []
       ]
