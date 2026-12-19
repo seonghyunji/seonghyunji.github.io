@@ -11,26 +11,26 @@ const projects = [
     "cover": "fenceExtended",
     "date": "2022.09 — 2022.12",
     "summary": [
-      "행사장에서 원하는 위치로 이동한 뒤 양쪽으로 펼쳐지는 펜스로봇의 프레임과 직선 구동부를 설계했습니다.",
-      "I designed the frame and linear drive for a mobile crowd barrier that extends on both sides."
+      "이동할 때는 접고, 멈춘 뒤에는 양쪽으로 펼칠 수 있도록 프레임을 설계했습니다. 두 가이드봉 사이에 리드스크루를 배치해 안쪽 프레임을 밀고 당깁니다.",
+      "I designed a sliding frame that retracts for travel and extends on both sides. A lead screw between two guide rods moves the inner frame."
     ],
     "role": [
-      "알루미늄 프레임과 펜스 확장 기구 설계",
-      "Design of the aluminum frame and extension mechanism"
+      "알루미늄 프레임 체결부와 펜스 확장용 직선 구동부 설계",
+      "Aluminum frame joints and linear drive for the sliding barrier"
     ],
     "lead": [
-      "행사장에서 통제 구간이 바뀔 때마다 여러 개의 펜스를 옮기는 수고를 줄이고 싶었습니다. 저희 팀은 앱으로 위치와 길이를 조절할 수 있는 펜스로봇을 제작했습니다.",
-      "Changing the layout of an event often means moving several barriers by hand. Our team built a mobile barrier that an operator can drive into position and extend using a phone app."
+      "행사장에서 통제 구간이 바뀔 때마다 여러 개의 펜스를 옮기는 수고를 줄이고 싶었습니다. 저희 팀은 앱으로 이동과 길이 조절을 제어하는 펜스로봇을 만들었습니다. 제가 맡은 부분은 프레임과 구동부였습니다. 펜스를 끝까지 펼칠 때 안쪽 프레임이 걸리지 않도록 두 가이드봉과 리드스크루를 나란히 배치했습니다.",
+      "Moving a row of barriers by hand takes time whenever an event layout changes. Our team built a barrier that an operator could move and extend from a phone. I designed the frame joints and drive so the inner frame could slide freely over its full travel."
     ],
     "sections": [
       [
         [
-          "외부 브래킷 없이 조립한 프레임",
-          "A frame without external brackets"
+          "프로파일을 직접 체결한 프레임",
+          "Bolting the frame together without external brackets"
         ],
         [
-          "알루미늄 프로파일에 볼트가 통과할 구멍을 뚫고, 맞물리는 프로파일에는 탭 가공으로 나사산을 냈습니다. 이렇게 프로파일끼리 직접 체결하고, 바퀴와 조향장치를 프레임에 고정하는 부품은 3D 프린팅으로 제작했습니다.",
-          "I designed the frame so the aluminum profiles could bolt directly together. We drilled clearance holes in one profile and tapped the mating profile, then 3D-printed mounts for the wheels and steering assembly."
+          "프레임을 조립할 때 외부 브래킷이 필요 없도록 두 알루미늄 프로파일을 볼트로 직접 연결하는 구조를 설계했습니다. 한쪽에는 볼트가 통과할 구멍을 뚫고 맞은편에는 나사산을 냈습니다. 바퀴와 조향장치를 프레임에 고정하는 부품은 팀에서 3D 프린팅으로 제작했습니다.",
+          "I designed the aluminum frame joints so we could bolt the profiles together without external brackets. We drilled a clearance hole in one profile and tapped a matching hole in the other. The team 3D-printed the mounts for the wheels and steering assembly."
         ],
         [
           [
@@ -47,12 +47,12 @@ const projects = [
       ],
       [
         [
-          "타이밍 벨트 구동과 가이드봉 정렬",
-          "Belt drive and guide rod alignment"
+          "프레임이 끝까지 움직이도록 가이드봉 정렬하기",
+          "Aligning the guide rods along the full stroke"
         ],
         [
-          "모터 축과 리드스크루에 풀리를 달고 타이밍 벨트로 연결했습니다. 스크루가 회전하면 안쪽 프레임이 가이드봉을 따라 직선으로 움직입니다. 조립할 때는 리니어 부싱이 움직이는 구간 전체에 걸쳐 두 가이드봉과 스크루를 평행하게 맞추는 일이 가장 까다로웠습니다.",
-          "A timing belt transmits rotation from the motor to the lead screw. As the screw turns, the inner frame slides along guide rods on linear bushings. The hardest part of assembly was keeping the guide rods parallel to the screw over the full travel of the frame."
+          "모터의 회전을 직선 운동으로 바꾸기 위해 모터와 리드스크루를 풀리와 타이밍 벨트로 연결했습니다. 스크루가 돌면 안쪽 프레임이 두 가이드봉을 따라 움직입니다. 조립할 때 가장 까다로웠던 점은 리니어 부싱이 어느 위치에서도 걸리지 않도록 두 가이드봉과 스크루를 평행하게 맞추는 일이었습니다.",
+          "I used pulleys and a timing belt to drive a lead screw from the motor. As the screw turns, it moves the inner frame along two guide rods. The hardest part of assembly was aligning both rods parallel to the screw so the linear bushings could slide without binding at either end."
         ],
         [
           [
@@ -130,26 +130,26 @@ const projects = [
     "cover": "cargoBuilt",
     "date": "2022.09 — 2022.12",
     "summary": [
-      "두 바퀴로 상자를 잡아 올리는 그리퍼와 이동식 차체를 설계했습니다. 시제품으로 상자를 들어 올리고, 별도 주행 시험에서 교차로를 통과했습니다.",
-      "I designed a wheel gripper and a mobile chassis. The prototype lifted a box and, in a separate test, followed a line through an intersection."
+      "바퀴 한 쌍으로 상자를 잡고 들어 올리는 그리퍼를 설계했습니다. 두 바퀴의 간격을 좁혀 상자를 잡고, 서로 반대 방향으로 돌려 들어 올립니다.",
+      "I designed a gripper that uses the same two wheels to grip and lift a box. The tires press against opposite sides and turn in opposite directions to pull the box upward."
     ],
     "role": [
-      "차체와 바퀴형 그리퍼 설계, 아크릴 가공 도면(DXF)과 3D 프린팅 모델(STL) 제작",
+      "이동식 차체와 바퀴형 그리퍼 설계, 아크릴 가공 도면(DXF)과 3D 프린팅 모델(STL) 제작",
       "Chassis and wheel gripper design, DXF drawings for acrylic cutting and STL models for 3D printing"
     ],
     "lead": [
-      "기초로봇공학실험에서 상자를 집어 지정된 지점까지 옮기는 로봇을 설계했습니다. 차체 아래의 바퀴는 주행에 쓰고, 앞쪽에 달린 바퀴 한 쌍은 상자를 잡고 들어 올리는 데 사용했습니다.",
-      "Our robotics lab project was to pick up a box and deliver it along a marked route. I designed a chassis with two sets of wheels. The lower wheels drive the robot, while the front pair grips and lifts the box."
+      "저희 팀의 목표는 바닥의 선을 따라 상자를 지정된 지점까지 옮기는 것이었습니다. 저는 차체와 그리퍼를 맡아 상자를 어떻게 잡고 바닥에서 들어 올릴지 고민했습니다. 차체 아래에는 주행용 바퀴를 두고, 앞쪽에는 간격과 회전 방향을 조절할 수 있는 바퀴 한 쌍을 달았습니다.",
+      "Our goal was to carry a box along a marked route. I designed the chassis and gripper, focusing on how to grip the box and lift it clear of the floor. One pair of wheels drives the base. A second pair at the front changes spacing and rotation direction to handle the box."
     ],
     "sections": [
       [
         [
-          "차체 설계와 시제품",
-          "From CAD to prototype"
+          "차체 앞쪽에 그리퍼와 리더기 배치하기",
+          "Fitting the gripper and tag reader at the front"
         ],
         [
-          "아크릴 상판과 하판 사이에 제어 기판과 구동 부품을 배치했습니다. 그리퍼 중앙에는 상자의 태그를 읽기 위한 RFID 리더기를 달았습니다.",
-          "I arranged the control electronics and drive components between two acrylic plates. An RFID reader sits between the gripper wheels, facing the box."
+          "상자를 잡을 때 RFID 리더기가 상자의 태그를 향하도록 두 바퀴 사이에 장착 공간을 뒀습니다. 제어 기판과 주행 구동부는 아크릴 상·하판 사이에 배치하고, 판을 자를 도면과 그리퍼 부품을 출력할 모델을 직접 만들었습니다.",
+          "I left room between the gripper wheels for an RFID reader facing the tag on the box. I arranged the controller and drive components between the acrylic plates and prepared the cutting drawings and 3D-print models for fabrication."
         ],
         [
           [
@@ -196,12 +196,12 @@ const projects = [
       ],
       [
         [
-          "바퀴형 그리퍼의 작동 원리",
-          "How the wheel gripper works"
+          "바퀴 간격으로 잡고 회전으로 들어 올리기",
+          "Closing the gap to grip and turning the wheels to lift"
         ],
         [
-          "서보모터가 두 바퀴 사이의 간격을 좁혀 상자 양쪽을 잡습니다. 이때 두 바퀴를 서로 반대 방향으로 돌리면 타이어와 상자 사이의 마찰로 상자가 위로 올라갑니다.",
-          "A servo closes the gap between the wheels until they grip opposite sides of the box. The wheels turn in opposite directions so that both tires pull the box upward by friction."
+          "먼저 서보모터가 바퀴 사이를 좁혀 상자의 양쪽 면을 누르도록 설계했습니다. 다음으로 두 타이어가 상자와 닿는 지점에서 모두 위로 움직이도록 좌우 바퀴의 회전 방향을 반대로 정했습니다. 이때 생기는 마찰로 상자가 올라갑니다.",
+          "I designed the servo mechanism to bring the wheels together against the sides of the box. The wheels then turn in opposite directions so both tire surfaces move upward where they touch the box. Friction lifts the box."
         ],
         [],
         null,
@@ -266,12 +266,12 @@ const projects = [
       ],
       [
         [
-          "아크릴 가공과 조립 여유",
-          "Acrylic plates and assembly clearance"
+          "기판 아래에 조립 여유가 필요한 이유",
+          "Allowing for solder joints under the board"
         ],
         [
-          "조립하면서 CAD 모델에는 없던 납땜 부위가 기판 아래로 돌출된 것을 확인했습니다. 다음 설계에서는 기판 아래에 약 3 mm의 여유를 두고, 체결 구멍을 설계하기 전에 실제 볼트와 너트의 치수를 확인하기로 했습니다.",
-          "During assembly, I found that the CAD model omitted the solder joints under the board. For the next design, I planned to leave about 3 mm of clearance beneath the board and check the available fasteners before sizing the holes."
+          "아크릴 상판은 140 × 100 mm, 하판은 150 × 100 mm로 설계했습니다. 실제로 조립해 보니 설계 모델에 없던 납땜 부위가 기판 아래로 튀어나와 있었습니다. 다음 설계에서는 기판 아래에 약 3 mm의 여유를 두고, 실제 볼트와 너트의 치수를 확인한 뒤 체결 구멍을 정하기로 했습니다.",
+          "I drew a 140 × 100 mm top plate and a 150 × 100 mm base plate. During assembly, I found that the solder joints protruded below the board and were missing from my model. For the next revision, I plan to leave about 3 mm beneath the board and measure the actual fasteners before sizing the mounting holes."
         ],
         [
           [
@@ -504,26 +504,26 @@ const projects = [
       "Assembly"
     ],
     "summary": [
-      "펜과 간식을 집는 책상 고정형 로봇팔을 설계했습니다. 곡선형 링크를 적용해 팔을 접을 때 발생하는 간섭을 줄이고, 그리퍼의 한쪽 핑거를 모터 축에 직접 연결했습니다.",
-      "I designed a desk-mounted arm to pick up pens and snacks. Curved links reduced interference as the arm folded. I connected one gripper finger directly to the motor shaft."
+      "책상 고정용 클램프부터 그리퍼까지 로봇팔 전체를 설계했습니다. 팔을 접을 때 부딪히던 링크를 곡선으로 바꾸고, 손목 무게를 줄이기 위해 한쪽 핑거를 모터 축에 직접 연결했습니다.",
+      "I designed the arm from the desk clamp to the gripper. I curved the links to clear each other when folded and mounted one finger directly on the motor shaft to reduce wrist weight."
     ],
     "role": [
-      "전체 기구 설계, 모터 배선 및 납땜 참여",
-      "Mechanical design of the full assembly, motor wiring and soldering"
+      "클램프·제어함·팔 링크·그리퍼 설계, 모터 배선 및 납땜 참여",
+      "Design of the clamp, electronics enclosure, arm links and gripper, plus motor wiring and soldering"
     ],
     "lead": [
-      "저희 팀 여섯 명은 책상에서 작업하는 사람이 손짓으로 펜을 건네받을 수 있도록 비서 로봇팔을 제작했습니다. 저는 필요한 동작과 예산을 고려해 4자유도 구조를 선택하고 클램프부터 그리퍼까지 설계했습니다.",
-      "Our six-person team built an assistive arm so a person working at a desk could request a pen with a hand gesture. I chose a four-axis layout to fit the tasks and budget and designed the hardware from the desk clamp to the gripper."
+      "저희 팀 여섯 명은 책상에서 작업하는 사람이 손짓하면 펜을 건네는 로봇팔을 만들었습니다. 저는 펜을 집어 손까지 옮기는 데 필요한 동작과 모터 예산을 따져 4자유도 구조를 선택했습니다. 설계할 때는 팔을 접을 때 링크가 부딪히지 않도록 하고 손목에 달리는 부품의 무게를 줄이는 데 집중했습니다.",
+      "Our six-person team built a desk-mounted arm that hands the user a pen in response to a gesture. I chose four degrees of freedom based on the motions needed to pick up and deliver the pen and the budget for motors. I focused on clearance when the arm folded and the weight carried at the wrist."
     ],
     "sections": [
       [
         [
-          "팔을 접을 때의 링크 간섭 개선",
-          "Reducing interference as the arm folds"
+          "팔을 접을 때 두 링크가 서로 비켜 가도록",
+          "Giving the links room to fold"
         ],
         [
-          "초기 시제품은 팔을 접을 때 직선형 링크끼리 부딪혔습니다. 두 링크 사이에 여유 공간이 생기도록 형상을 곡선으로 바꿨고, 같은 동작에서 간섭이 줄어든 것을 확인했습니다. 모터에 가해지는 부하를 줄이기 위해 링크의 불필요한 부분도 덜어냈습니다.",
-          "When I folded the first prototype, the straight links collided. I curved the links to create clearance and observed less interference when folding the arm. I also removed excess material from the links to reduce the load on the motors."
+          "첫 시제품에서는 팔을 접다가 직선형 링크끼리 부딪혔습니다. 저는 두 링크가 가까워지는 부분을 곡선으로 바꿔 공간을 확보했습니다. 같은 동작을 다시 시험해 간섭이 줄어든 것을 확인했고, 모터 부하를 줄이기 위해 링크에서 불필요한 부분도 덜어냈습니다.",
+          "The straight links collided as the first prototype folded. I curved the sections where the links came closest and repeated the motion to check that the interference had decreased. I also removed excess material from the links to ease the load on the motors."
         ],
         [
           [
@@ -540,12 +540,12 @@ const projects = [
       ],
       [
         [
-          "한쪽 핑거를 모터 축에 직접 연결",
-          "Direct drive for one gripper finger"
+          "두 개의 링크를 생략한 그리퍼",
+          "Removing two links from the gripper design"
         ],
         [
-          "초기에는 링크 두 개로 모터의 회전을 그리퍼에 전달하는 방식을 검토했습니다. 손목 끝의 무게를 줄이고 구조를 단순화하기 위해 중간 링크를 없애고 한쪽 핑거를 모터 축에 직접 연결했습니다.",
-          "I initially considered a two-link transmission for the gripper. To reduce weight at the wrist and simplify the mechanism, I removed the intermediate links and mounted one finger directly on the motor shaft."
+          "처음에는 모터 회전을 두 개의 링크로 핑거에 전달하는 안을 검토했습니다. 두 링크 모두 손목 끝에 달려야 해서, 무게와 부품 수를 줄일 수 있도록 한쪽 핑거를 모터 축에 바로 연결하는 구조로 바꿨습니다.",
+          "My first concept used two links to transmit motor rotation to the fingers. Both links would have added weight at the end of the arm. I simplified the gripper by mounting one finger directly on the motor shaft."
         ],
         [],
         false,
@@ -560,12 +560,12 @@ const projects = [
       ],
       [
         [
-          "책상 고정과 배선",
-          "Desk mounting and cable routing"
+          "책상 두께와 케이블 접근을 고려한 고정부",
+          "A clamp that keeps the connectors accessible"
         ],
         [
-          "책상 두께에 맞춰 조일 수 있는 클램프 위에 제어·통신 기판을 모았습니다. 케이스를 열지 않고 케이블을 꽂을 수 있도록 커넥터를 바깥쪽으로 향하게 배치했습니다. 모터 배선과 납땜에 참여하면서 관절이 회전할 때 선이 걸리거나 꼬이지 않도록 배선 경로를 정했습니다.",
-          "I grouped the control and communication boards above an adjustable desk clamp. I oriented the connectors toward openings in the enclosure for access without removing the lid. I also helped route and solder the motor wires, allowing for joint rotation to avoid snags."
+          "책상 두께에 맞게 조일 수 있는 클램프를 설계하고 그 위에 제어함을 올렸습니다. 뚜껑을 열지 않고 케이블을 꽂을 수 있게 기판의 커넥터를 바깥쪽으로 향하게 했습니다. 모터 배선과 납땜에도 참여해 관절이 움직일 때 전선이 걸리거나 꼬이지 않도록 배선 경로를 잡았습니다.",
+          "I designed an adjustable desk clamp and mounted the electronics enclosure on top. I oriented the board connectors outward so cables could be plugged in with the lid closed. I also helped wire and solder the motors, routing the leads to avoid snagging or twisting as the joints turned."
         ],
         [
           [
@@ -632,26 +632,26 @@ const projects = [
       "Differential Drive"
     ],
     "summary": [
-      "이동로봇의 차체와 센서 고정부를 설계했습니다. 카메라 흔들림을 줄이기 위해 폭이 넓은 지지대를 시험한 뒤, 무게를 줄이려고 가느다란 기둥으로 바꿨습니다.",
-      "I designed the chassis and sensor mounts. I tested a wide camera support to reduce vibration, then switched to a slimmer mast to save weight."
+      "차체와 센서 고정부를 설계하고, 사람의 상체가 카메라에 잡히도록 지지대를 세웠습니다. 흔들림을 줄이려고 만든 넓은 지지대가 무거워 최종형에는 가느다란 기둥을 썼습니다.",
+      "I designed the chassis and sensor mounts. After testing a wide mast to steady the camera, I switched to a slimmer one to reduce weight."
     ],
     "role": [
-      "차체, 카메라 지지대, 라이다 고정부 설계",
-      "Design of the chassis, camera mast and LiDAR mount"
+      "차동구동 차체, 라이다 고정부 및 카메라 지지대 설계 전담",
+      "Mechanical design of the differential-drive chassis, LiDAR mount and camera mast"
     ],
     "lead": [
-      "세 명이 함께 장애물을 피하며 사람을 따라가는 이동로봇을 제작했습니다. 저는 기구 설계를 전담하고, 두 팀원은 주행과 사람 추적 소프트웨어를 개발했습니다.",
-      "Three of us built a mobile robot to follow a person and avoid obstacles. I handled the mechanical design, and my teammates developed the navigation and tracking software."
+      "세 명이 함께 장애물을 피하며 사람을 따라가는 이동로봇을 만들었습니다. 저는 기구 설계를 전담하고 두 팀원은 주행과 사람 추적 소프트웨어를 개발했습니다. 제 과제는 라이다가 주변 장애물을 감지하고 카메라가 사람의 상체를 볼 수 있게 두 센서의 위치와 높이를 정하는 일이었습니다.",
+      "Three of us built a robot to follow a person while avoiding obstacles. I handled the mechanical design, and my teammates developed the navigation and tracking software. I had to place the sensors so the LiDAR could detect nearby obstacles while the camera kept a person’s upper body in view."
     ],
     "sections": [
       [
         [
-          "라이다는 차체 중앙에, 카메라는 기둥 위에",
-          "Placing the two sensors"
+          "사람을 추적하는 카메라의 높이 정하기",
+          "Setting camera height for pose tracking"
         ],
         [
-          "라이다는 주변 장애물을 감지하도록 차체 중앙에 고정했습니다. 카메라는 사람의 상체가 시야에 들어오도록 차체 가장자리에 세운 기둥 위에 장착했습니다. 팀원들은 카메라 영상에서 사람의 양쪽 어깨와 골반 위치를 추적했습니다.",
-          "I mounted the LiDAR at the center of the chassis to scan nearby obstacles. I raised the camera on a mast at the edge of the chassis to keep a person’s upper body in view. My teammates tracked the person’s shoulders and hips in the camera feed."
+          "팀원들이 개발한 추적 프로그램은 영상에서 사람의 양쪽 어깨와 골반 위치를 사용했습니다. 이 지점들이 함께 보이도록 차체 가장자리에 기둥을 세워 카메라를 높였습니다. 주변을 스캔하는 라이다는 차체 중앙에 별도 고정부를 설계해 장착했습니다.",
+          "The tracking software used the positions of both shoulders and hips. To keep those points in the same frame, I raised the camera on a mast at the edge of the chassis. I designed a separate central mount for the LiDAR to scan the surroundings."
         ],
         [
           [
@@ -688,12 +688,12 @@ const projects = [
       ],
       [
         [
-          "차체 상·하부 배치와 차동구동",
-          "Chassis layout and differential drive"
+          "센서와 구동부를 나눠 배치한 차체",
+          "Separating the sensors and drive components"
         ],
         [
-          "차체 윗면에는 라이다 고정부 양옆에 제어 기판을 배치했습니다. 아랫면에는 배터리와 두 구동 모터를 고정하고, 반대쪽 끝을 볼 캐스터로 받쳤습니다. 좌우 바퀴의 회전 속도 차로 방향을 바꾸는 구조입니다.",
-          "I placed the control boards on either side of the LiDAR mount. Underneath, I mounted the battery and two drive motors, with a ball caster supporting the opposite end. The robot steers by varying the speed of each wheel."
+          "차체 윗면 중앙에 라이다를 고정하고 양옆에 제어 기판을 배치했습니다. 아래에는 배터리와 좌우 구동 모터를 고정하고 반대쪽 끝은 볼 캐스터로 받쳤습니다. 두 바퀴의 속도 차로 방향을 바꾸는 차동구동 방식입니다.",
+          "I reserved the center of the upper deck for the LiDAR and placed control boards on either side. Underneath, I mounted the battery and two drive motors, with a ball caster supporting the opposite end. The robot steers by varying the speeds of its two drive wheels."
         ],
         [
           [
@@ -730,12 +730,12 @@ const projects = [
       ],
       [
         [
-          "카메라 지지대의 진동과 무게",
-          "Camera vibration and mast weight"
+          "넓은 지지대에서 가느다란 기둥으로",
+          "Trading off camera stability and mast weight"
         ],
         [
-          "주행 중 카메라의 흔들림을 줄이기 위해 폭이 넓은 지지대를 설계해 차체에 장착했습니다. 하지만 지지대가 너무 무거워 최종형에는 가느다란 기둥을 사용했습니다.",
-          "I tried a wide camera support to limit vibration while the robot was moving. Once mounted, the support proved too heavy, so I used a slender mast for the final build."
+          "카메라를 높이 달면서 주행 중 영상이 흔들릴 수 있다는 점이 걱정됐습니다. 처음에는 폭이 넓은 지지대를 설계해 차체에 장착했지만, 실제로 조립해 보니 지지대 자체가 너무 무거웠습니다. 최종형에서는 카메라를 높은 위치에 두면서 무게를 줄이기 위해 가느다란 기둥으로 바꿨습니다.",
+          "Raising the camera made vibration during travel a concern. I designed and tested a wide support to steady it, but the support added too much weight. For the final version, I kept the camera elevated and switched to a slender mast."
         ],
         [
           [
@@ -821,26 +821,26 @@ const projects = [
       "ROBSTRIDE02"
     ],
     "summary": [
-      "1.3 m 휴머노이드의 전신 기구를 설계했습니다. 시험 중 발목 브래킷과 링크 로드가 반복해서 부러져 브래킷을 두껍게 만들고 속이 빈 로드를 알루미늄 중실봉으로 바꿨습니다.",
-      "I designed the full mechanical structure of a 1.3 m humanoid. After repeated failures during testing, I thickened the ankle brackets and replaced the hollow linkage rods with solid aluminum rods."
+      "1.3 m 휴머노이드의 전신 기구를 설계했습니다. 고관절의 롤과 요 동작에 두 모터가 함께 힘을 낼 수 있도록 회전축을 각각 45° 기울였습니다.",
+      "I designed the mechanical structure of a 1.3 m humanoid. I inclined two hip axes by 45° each so both motors could share the load during roll and yaw."
     ],
     "role": [
-      "전신 기구 설계, 부품 선정 및 조립 참여",
-      "Full-body mechanical design, component selection and assembly"
+      "전신 기구설계, 관절 부품 선정 및 조립 참여",
+      "Mechanical design of the full robot, joint component selection and hands-on assembly"
     ],
     "lead": [
-      "3D 프린팅 부품과 알루미늄 프로파일을 조합해 보행과 양팔 동작을 시험할 수 있는 휴머노이드를 만들었습니다. 다리 하나에 고관절 3축, 무릎 1축, 발목 1축을 배치하고 양팔에는 각각 4개의 자유도를 두었습니다.",
-      "We built a 1.3 m humanoid from 3D-printed parts and aluminum extrusions to test walking and two-arm manipulation. I designed each leg with three axes at the hip, one at the knee and one at the ankle. Each arm has four degrees of freedom."
+      "저희 팀은 보행과 양팔 동작을 시험할 수 있는 휴머노이드를 만들었습니다. 저는 다리 한쪽에 고관절 3축, 무릎 1축, 발목 1축을 배치하고 양팔은 각각 4자유도로 설계했습니다. 다리를 움직일 때 발끝 쪽의 무게와 고관절 모터에 걸리는 부담을 어떻게 줄일지가 가장 큰 고민이었습니다.",
+      "Our team built a humanoid to test walking and two-arm manipulation. I designed each leg with three hip axes, one knee axis and one ankle axis, and gave each arm four degrees of freedom. My two main concerns were keeping weight away from the feet and managing the torque required at the hips."
     ],
     "sections": [
       [
         [
-          "다리 한쪽부터 하체 전체까지",
-          "From one leg to a complete lower body"
+          "한쪽 다리로 먼저 시험한 모터와 링크 배치",
+          "Testing the motor and linkage layout on one leg"
         ],
         [
-          "첫 시험 모델은 흰색 PLA로 출력한 한쪽 다리였습니다. 모터와 링크를 조립해 프레임에 고정한 뒤, 후속 모델에서는 출력 소재를 PLA-CF와 PETG-CF로 바꾸고 양쪽 다리를 골반에 연결했습니다.",
-          "I first assembled a single leg from white PLA parts and mounted it on a test frame. For the next build, I switched to PLA-CF and PETG-CF and connected both legs to the pelvis."
+          "다리 끝에 무게가 몰리면 다리를 앞뒤로 움직일 때 더 큰 토크가 필요합니다. 저는 모터를 몸통에 가깝게 두고 링크로 관절에 힘을 전달하도록 설계했습니다. 팀은 흰색 PLA로 한쪽 다리를 먼저 출력해 프레임에 고정하고, 이후 PLA-CF와 PETG-CF로 부품을 출력해 양쪽 다리를 골반에 연결했습니다.",
+          "Weight near the foot makes the leg harder to swing. I placed motors closer to the torso and used links to transmit motion to the joints. We first mounted a single white PLA leg on a test frame. For the next build, we printed parts in PLA-CF and PETG-CF and connected both legs to the pelvis."
         ],
         [
           [
@@ -911,8 +911,8 @@ const projects = [
           "Why I inclined two hip axes by 45°"
         ],
         [
-          "고관절의 롤과 요 동작에서 모터 하나에 토크 부담이 집중되는 것을 줄이고 싶었습니다. 두 ROBSTRIDE02 모터가 각 동작에 함께 기여하도록 롤과 요에 쓰이는 회전축을 각각 45° 기울여 배치했습니다.",
-          "I wanted to avoid placing the full torque demand for hip roll or yaw on a single motor. I inclined the two axes by 45° each so that both ROBSTRIDE02 actuators could contribute to either motion."
+          "다리를 옆으로 벌리거나 안팎으로 돌릴 때 모터 하나가 해당 동작에 필요한 토크를 모두 감당하는 구조는 피하고 싶었습니다. 그래서 고관절의 롤과 요 회전축을 각각 45° 기울여, 어느 동작에서든 두 ROBSTRIDE02 모터가 함께 힘을 낼 수 있도록 설계했습니다.",
+          "I wanted the two hip motors to share the work of moving the leg out to the side and rotating it inward or outward. I inclined the roll and yaw axes by 45° each so both ROBSTRIDE02 motors could contribute to either motion."
         ],
         [
           [
@@ -970,12 +970,12 @@ const projects = [
       ],
       [
         [
-          "반복 파손에 대응한 설계 변경",
-          "Redesigning parts after repeated failures"
+          "반복해서 부러진 브래킷과 연결봉 보강",
+          "Redesigning the ankle brackets and linkage rods"
         ],
         [
-          "시험 중 발목 브래킷과 링크 로드가 반복해서 파손됐습니다. 발목 브래킷은 두께를 늘리고 알루미늄 프로파일과 맞닿는 체결면을 넓혔습니다. 링크 로드는 알루미늄 파이프에 직접 체결 구멍을 뚫어 만든 부품이었는데, 알루미늄 중실봉으로 교체한 뒤에는 파손이 재발하지 않았습니다.",
-          "The ankle brackets and linkage rods repeatedly broke during testing. I thickened the brackets and widened the mounting surface against the aluminum extrusion. I had made the linkage rods by drilling mounting holes in aluminum tubing. Switching to solid aluminum rods resolved the recurring rod failures."
+          "시험 중 발목 브래킷과 링크 로드가 반복해서 부러졌습니다. 저는 브래킷의 두께를 늘리고 알루미늄 프로파일과 맞닿는 체결면을 넓혔습니다. 체결 구멍을 뚫어 쓰던 속이 빈 알루미늄 파이프는 알루미늄 중실봉으로 바꿨습니다. 이후 시험에서는 링크 로드가 다시 부러지지 않았습니다.",
+          "The ankle brackets and linkage rods broke repeatedly in testing. I made the brackets thicker and widened the mounting surface against the aluminum extrusion. I also replaced the hollow tubes I had drilled for fasteners with solid aluminum rods. The rods did not break again in subsequent tests."
         ],
         [
           [
@@ -1012,12 +1012,12 @@ const projects = [
       ],
       [
         [
-          "상체와 양팔 조립",
-          "Torso and arm assembly"
+          "양팔과 카메라를 지지하는 상체",
+          "Supporting the arms and stereo camera"
         ],
         [
-          "알루미늄 프로파일로 만든 몸통에 양팔을 연결하고, 목에는 스테레오 카메라의 방향을 조절할 수 있는 2자유도 관절을 배치했습니다.",
-          "We attached both arms to an aluminum extrusion frame. I designed a two-axis neck so the stereo camera could change its viewing direction."
+          "양팔을 연결할 몸통은 알루미늄 프로파일로 구성했습니다. 몸통을 움직이지 않고도 스테레오 카메라가 보는 방향을 바꿀 수 있도록 목에는 2자유도 관절을 설계했습니다.",
+          "I designed an aluminum extrusion frame to carry both arms and a two-axis neck so the stereo camera could look in different directions without turning the torso."
         ],
         [
           [
@@ -1235,16 +1235,16 @@ const projects = [
     "cover": "samsung.png",
     "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "기구설계"],
     "summary": [
-      "산업디자인학부생 3명과 차세대 로봇청소기를 기획했습니다. 저는 기구설계를 맡고, 시험 장치를 직접 만들어 여러 시제품의 청소 성능을 비교했습니다.",
-      "I worked with three industrial design students on a next-generation robot vacuum. I designed mechanisms, built a test rig and compared the cleaning performance of several prototypes."
+      "산업디자인학부생 3명과 로봇청소기를 기획하고 기구설계를 맡았습니다. 손으로 시험할 때마다 달라지는 힘과 속도의 영향을 줄이기 위해 시험 장치를 직접 만들었습니다.",
+      "I designed mechanisms for a robot vacuum with three industrial design students. I built a test rig to reduce variations in pressure and speed when comparing prototypes."
     ],
     "lead": [
-      "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 산업디자인학부생 3명과 로봇공학과 학부생인 제가 한 팀을 이뤘습니다. 산업디자인 전공 교수님의 지도 아래 저희 네 명은 차세대 로봇청소기 콘셉트를 기획하고 제안했습니다.",
-      "Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division collaborated on this project. Under the guidance of an industrial design professor, three industrial design undergraduates and I developed a concept for a next-generation robot vacuum. I was the only robotics engineering student on our four-person team."
+      "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 산업디자인 전공 교수님의 지도 아래 산업디자인학부생 3명과 로봇공학과 학부생인 제가 한 팀을 이뤘습니다. 팀에서 유일한 로봇공학 전공자로서 저는 디자인 아이디어를 구현할 기구를 설계하고 시제품의 성능을 비교할 시험 장치를 만들었습니다.",
+      "Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division collaborated on this project. Under the guidance of an industrial design professor, I worked with three industrial design undergraduates. As the only robotics engineering student, I was responsible for translating our ideas into mechanisms and developing a way to compare prototypes."
     ],
     "role": [
-      "기구설계와 구현 가능성 검토, 시험 장치 제작 및 시제품 시험",
-      "Mechanical engineer · Mechanism design, feasibility assessment, test rig construction and prototype testing"
+      "기구설계와 구현 가능성 검토, 시험 장치 제작 및 시제품 비교 시험",
+      "Mechanical engineer · Mechanism layout, feasibility reviews, test rig fabrication and comparative testing"
     ],
     "introPhoto": ["samsungEntrance", "삼성전자 사업장 입구", "Entrance to the Samsung Electronics campus"],
     "sections": [
@@ -1257,10 +1257,10 @@ const projects = [
         []
       ],
       [
-        ["디자인 아이디어를 기구로 옮기는 과정", "Turning design ideas into mechanisms"],
+        ["아이디어를 부품의 움직임으로 구체화하기", "Translating each feature into mechanical motion"],
         [
-          "디자인 전공 팀원들과 함께 구상한 기능을 로봇이 수행해야 할 동작으로 나눴습니다. 저는 동작마다 어떤 부품이 어느 방향으로 움직여야 하는지 정리한 뒤, 그 움직임을 만들 수 있도록 부품의 배치와 연결 구조를 설계했습니다.",
-          "As we developed ideas together, I broke each feature down into the movements the robot would need to make. I identified the parts required for each movement and designed how they would fit together and interact."
+          "팀원들과 기능을 구상할 때 저는 로봇이 해야 할 동작을 순서대로 나눠 봤습니다. 동작마다 움직여야 할 부품과 고정할 부품을 구분하고, 원하는 방향으로 힘과 움직임이 전달되도록 부품 배치와 연결 구조를 설계했습니다. 이 설계를 토대로 팀과 함께 시제품으로 시험할 아이디어를 검토했습니다.",
+          "For each feature, I broke the task into a sequence of motions. I identified which parts had to move and which had to stay fixed, then designed the layout and connections to transmit motion in the intended direction. We used those designs to decide which ideas to prototype."
         ],
         []
       ],
@@ -1305,26 +1305,26 @@ const projects = [
       "Prototyping"
     ],
     "summary": [
-      "파지면이 평행하게 움직이는 교체형 팁 그리퍼를 설계했습니다. ALICE-M1에 장착해 세워진 캔과 누워 있는 캔을 집어 옮겼습니다.",
-      "I designed a parallel gripper with replaceable fingertips. We mounted it on ALICE-M1 to pick up and move both upright and horizontal cans."
+      "좁은 공간에서도 물체를 잡을 수 있도록 평행 링크와 교체형 팁을 설계했습니다. 완전히 닫았을 때 폭은 약 76.5 mm이고, 두 팁은 최대 112 mm까지 벌어집니다.",
+      "I designed a parallel linkage and replaceable tips for a gripper that fits into tight spaces. The closed gripper is about 76.5 mm wide, and the tips open up to 112 mm apart."
     ],
     "role": [
-      "그리퍼 기구 설계, 시제품 제작·조립 및 파지 시험 참여",
-      "Gripper design, prototype fabrication, assembly and grasp testing"
+      "본체·평행 링크·교체형 팁 설계, 시제품 제작·조립 및 파지 시험 참여",
+      "Housing, linkage and fingertip design, plus prototyping, assembly and grasp tests with the team"
     ],
     "lead": [
-      "좁은 공간에서 물체를 집기 위해 그리퍼의 외곽 폭을 줄이고, 두 팁이 열리고 닫히는 동안 파지면이 평행을 유지하도록 링크를 설계했습니다. 완성한 그리퍼를 ALICE-M1의 양팔에 장착해 캔을 집어 옮기는 시험을 진행했습니다.",
-      "I designed a compact linkage that keeps the gripping faces parallel as the fingers open and close in tight spaces. We fitted a gripper to each arm of ALICE-M1 and tested the robot’s ability to pick up and move cans."
+      "ALICE-M1의 양팔에 장착할 그리퍼를 설계하면서 두 가지를 함께 고려했습니다. 물체 옆으로 들어갈 때는 그리퍼가 좁아야 하고, 물체를 잡을 때는 팁을 충분히 벌려도 두 면이 평행해야 했습니다. 저는 본체 안에 구동부를 배치하고 팁 홀더의 방향을 잡아 주는 링크를 설계했습니다.",
+      "For a gripper on each arm of ALICE-M1, I needed a narrow body that could reach between objects and fingers that stayed parallel across a wide opening. I designed the housing and drive layout, then linked each fingertip holder to the body to control its orientation."
     ],
     "sections": [
       [
         [
-          "평행 개폐와 파지 범위",
-          "Parallel motion and opening range"
+          "좁은 본체 안에서 확보한 파지 범위",
+          "Balancing width, reach and part thickness"
         ],
         [
-          "두 파지면 사이의 간격은 34~112 mm이고, 닫았을 때 그리퍼 전체 폭은 약 76.5 mm입니다. 3D 프린팅 부품의 강도를 확보하기 위해 이 폭 안에서 본체와 링크를 최대한 두껍게 설계하고 부품 수를 줄였습니다.",
-          "The gap between the gripping faces ranges from 34 to 112 mm. The closed gripper is about 76.5 mm wide overall. To strengthen the 3D-printed parts, I reduced the part count and made the housing and links as thick as the available space allowed."
+          "두 파지면 사이의 간격은 34~112 mm이고, 완전히 닫았을 때 그리퍼의 전체 폭은 약 76.5 mm입니다. 외곽 폭을 줄이면서도 3D 프린팅 부품의 강도를 확보하려고 부품 수를 줄이고, 남은 공간을 본체와 링크의 두께를 늘리는 데 썼습니다.",
+          "The gripping faces open from 34 to 112 mm apart. The gripper’s overall width when closed is about 76.5 mm. To preserve the strength of the printed parts within that width, I reduced the part count and used the available space for thicker links and housing walls."
         ],
         [
           [
@@ -1352,12 +1352,12 @@ const projects = [
       ],
       [
         [
-          "베벨기어와 링크 구동 구조",
-          "Bevel gears and linkage"
+          "팁이 벌어져도 파지면이 기울지 않도록",
+          "Keeping the gripping faces parallel"
         ],
         [
-          "모터의 회전은 기어비가 1:1인 베벨기어를 거쳐 크랭크로 전달됩니다. 크랭크가 회전하면 본체와 팁 홀더를 잇는 가이드 링크가 홀더의 방향을 일정하게 유지합니다.",
-          "A pair of bevel gears with a 1:1 ratio transfers motor rotation to the cranks. As the cranks turn, guide links between the housing and the fingertip holders keep the two gripping faces parallel."
+          "모터의 회전은 1:1 베벨기어를 거쳐 크랭크로 전달됩니다. 저는 크랭크가 팁 홀더를 움직일 때 홀더까지 함께 기울지 않도록 본체와 홀더 사이에 가이드 링크를 연결했습니다. 이 링크가 양쪽 팁의 방향을 잡아 줍니다.",
+          "A 1:1 bevel gear pair transmits motor rotation to the cranks. I added a guide link between the housing and each fingertip holder. As the cranks move the holders apart, the guide links keep the holders from tilting."
         ],
         [
           ["gripAssembly", "왼쪽부터 모터와 입력 기어, 본체, 구동부, 팁 홀더, 교체형 팁", "From left to right, motor and input gear, housing, drive assembly, holders and fingertips"]
@@ -1373,10 +1373,10 @@ const projects = [
         }
       ],
       [
-        ["교체형 팁과 ALICE-M1 장착", "Replaceable fingertips on ALICE-M1"],
+        ["본체를 열지 않고 교체하는 팁", "Changing tips without opening the housing"],
         [
-          "카메라 영상에서 팁의 위치를 쉽게 구분할 수 있도록 길이 100 mm의 팁만 초록색으로 출력했습니다. 나사 두 개를 풀면 본체를 분해하지 않고 물체의 형상에 맞는 팁으로 교체할 수 있습니다.",
-          "I printed the 100 mm fingertips in green so they would stand out in the camera feed. Removing two screws lets the user fit tips shaped for a different object without disassembling the gripper."
+          "물체의 모양이 달라져도 같은 구동부를 쓸 수 있도록 나사 두 개만 풀면 팁이 분리되게 설계했습니다. 카메라 영상에서 물체와 닿는 부분이 잘 보이도록 길이 100 mm의 팁만 초록색으로 출력했습니다.",
+          "I designed the tips to come off with two screws so we could adapt the gripper to different objects without disassembling the drive. We printed only the 100 mm tips in green to make the contact surfaces easy to locate in the camera feed."
         ],
         [
           ["gripAlice", "ALICE-M1의 양팔 끝에 장착한 그리퍼", "Grippers mounted on both arms of ALICE-M1"]
@@ -1427,26 +1427,26 @@ const projects = [
       "Parallel Linkage"
     ],
     "summary": [
-      "1.3 m 플랫폼의 프레임을 알루미늄 가공 구조로 바꾸고, 발목에 롤 자유도를 추가했습니다.",
-      "I redesigned the 1.3 m platform for a machined aluminum frame and added ankle roll."
+      "발을 앞뒤뿐 아니라 좌우로도 기울일 수 있도록 두 모터와 병렬 링크로 발목을 다시 설계했습니다. 현재 알루미늄 하체를 조립하고 있습니다.",
+      "I redesigned the ankle with two motors and a parallel linkage to add roll alongside pitch. I’m now assembling the aluminum lower body."
     ],
     "role": [
-      "전신 기구설계 및 하체 조립",
-      "Full-body mechanical design and lower-body assembly"
+      "전신 기구설계 담당 · 현재 하체 조립 및 상체 설계 사전 조사",
+      "Mechanical design for the full robot · Lower-body assembly and research for the upper body"
     ],
     "lead": [
-      "기존 키를 유지하면서 3D 프린팅 부품을 알루미늄 가공 부품으로 전환하는 프로젝트입니다. 현재 하체를 조립하고 있으며, 상체는 설계에 앞서 구조와 부품을 조사하고 있습니다.",
-      "The new design retains the original height while moving from printed parts to machined aluminum. Lower-body assembly is underway, and I am researching structures and components for the upper body."
+      "1세대에서 제가 설계한 발목은 앞뒤로만 움직였습니다. 2세대에서는 발을 좌우로도 기울일 수 있도록 하체를 다시 설계했습니다. 3D 프린팅 부품을 알루미늄 가공 부품으로 바꾸면서도 키는 약 1.3 m로 유지하고, 전체 무게는 1세대와 비슷하게 맞추는 것이 목표입니다.",
+      "The ankle I designed for the first robot could only pitch forward and back. I redesigned the lower body to let the foot tilt sideways as well. As we switch from printed parts to machined aluminum, my goal is to keep the robot about 1.3 m tall and close to its original weight."
     ],
     "sections": [
       [
         [
-          "앞뒤와 좌우로 기울어지는 발목",
-          "Adding a second axis to the ankle"
+          "발목 한 축에서 두 축으로",
+          "From one ankle axis to two"
         ],
         [
-          "이전 로봇은 발목을 앞뒤로만 움직일 수 있었습니다. 이번에는 두 구동기와 병렬 링크를 이용해 발을 좌우로도 기울일 수 있도록 설계했습니다.",
-          "The original ankle could pitch forward and back. A pair of actuators and a parallel linkage now allow the foot to roll from side to side as well."
+          "발목에 롤 축을 추가하면서 두 모터의 움직임을 하나의 발판에 전달해야 했습니다. 저는 두 모터에서 나온 연결봉이 각각 발판을 움직이도록 병렬 링크를 설계했습니다. 아래 모델은 발판이 앞뒤로 기울어지는 피치와 좌우로 기울어지는 롤 동작을 보여줍니다.",
+          "Adding roll meant bringing the motion of two motors to a single footplate. I designed a parallel linkage with one rod from each motor to the same plate. The models below show the two motions separately, pitching forward and back and rolling from side to side."
         ],
         [
           [
@@ -1468,12 +1468,12 @@ const projects = [
       ],
       [
         [
-          "하체의 모터 배치",
-          "Actuator layout"
+          "정강이에 두 모터를 배치한 방식",
+          "Fitting two ankle motors on the shank"
         ],
         [
-          "발목을 구동하는 모터는 발목보다 위쪽에 배치하고 링크로 발과 연결했습니다. 아래 모델은 무릎을 굽혔을 때의 모터와 링크 위치를 보여줍니다.",
-          "I mounted the ankle actuators above the joint and linked them to the foot. The side view shows how the motors and links fit with the knee bent."
+          "1세대에서는 정강이에 모터 하나를 두고 링크로 발목을 움직였습니다. 이번에는 두 모터를 정강이 양쪽에 높이를 달리해 배치하고, 각각의 연결봉이 발판까지 이어지도록 설계했습니다. 현재 이 하체를 조립하고 있으며, 상체는 설계에 앞서 구조와 부품을 조사하고 있습니다.",
+          "The first design already drove the ankle from a motor on the shank. To fit two motors, I placed them on opposite sides of the shank at different heights and routed a rod from each to the footplate. I’m assembling the lower body and researching components and layouts before starting the upper-body design."
         ],
         [
           [
