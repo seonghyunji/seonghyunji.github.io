@@ -43,6 +43,7 @@ function article(p){
  $('main').innerHTML=`<article class="detail wrap"><a class="back" href="#projects">${icon('back')}${t('프로젝트 목록','Projects')}</a>
  ${label(date(p))}<h1>${tr(p.title)}</h1>
  <p class="lead">${tr(p.lead)}</p><div class="responsibility"><b>${t('담당한 일','My role')}</b>${tr(p.role)}</div>
+ ${p.introPhoto?gallery([p.introPhoto]):''}
  ${p.sections.map(section=>projectSection(p.id,section)).join('')}
  ${p.disclosure?`<p class="disclosure">${tr(p.disclosure)}</p>`:''}
  <a class="next-project" href="${next?"#work/"+next.id:"#projects"}"><small>${next?t('다음 프로젝트','Next project'):t('목록으로','Back to')}</small><strong>${next?tr(next.title):t("전체 프로젝트","All projects")}</strong>${icon('arrow')}</a></article>`;

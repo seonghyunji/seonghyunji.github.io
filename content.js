@@ -1196,17 +1196,18 @@ const projects = [
     "cover": "samsung.png",
     "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "기구설계"],
     "summary": [
-      "산업디자인학부생 3명과 차세대 로봇청소기를 기획했습니다. 팀에서 유일한 로봇공학 전공자로서 기구설계와 기술 검토를 맡았습니다.",
-      "I worked with three industrial design students on a robot vacuum concept. As the team’s only robotics engineering student, I handled mechanical design and feasibility reviews."
+      "산업디자인학부생 3명과 차세대 로봇청소기를 기획했습니다. 저는 기구설계를 맡고, 시험 장치를 직접 만들어 시제품의 청소 성능을 비교했습니다.",
+      "I worked with three industrial design students on a next-generation robot vacuum. I designed the mechanisms, built a test rig and ran tests to compare cleaning performance."
     ],
     "lead": [
       "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 산업디자인학부생 3명과 로봇공학과 학부생인 제가 한 팀을 이뤘습니다. 산업디자인 전공 교수님의 지도 아래 저희 네 명은 차세대 로봇청소기 콘셉트를 기획하고 제안했습니다.",
       "Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division collaborated on this project. Under the guidance of an industrial design professor, three industrial design undergraduates and I developed a concept for a next-generation robot vacuum. I was the only robotics engineering student on our four-person team."
     ],
     "role": [
-      "기존 제품의 구조 조사, 하드웨어 구상·기구설계, 기술적 구현 가능성 검토",
-      "Mechanical engineer · Product research, mechanism design and feasibility assessment"
+      "기구설계와 구현 가능성 검토, 시험 장치 제작 및 시제품 시험",
+      "Mechanical engineer · Mechanism design, feasibility assessment, test rig construction and prototype testing"
     ],
+    "introPhoto": ["samsungEntrance", "삼성전자 사업장 입구", "Entrance to the Samsung Electronics campus"],
     "sections": [
       [
         ["청소 사각지대와 소음 조사", "Research on cleaning coverage and noise"],
@@ -1225,10 +1226,10 @@ const projects = [
         []
       ],
       [
-        ["구현 가능성 검토와 시제품 시험", "Feasibility and prototype testing"],
+        ["시험 장치 제작과 청소 성능 비교", "Building a test rig and comparing cleaning performance"],
         [
-          "저는 설계안을 바탕으로 각 기능의 구현 가능성을 검토했습니다. 저희 팀은 일부 아이디어를 시제품으로 만들어 같은 조건에서 청소 결과를 비교했습니다. 최종 발표에서는 사용자에게 어떤 불편이 있었고, 제안한 기구가 어떤 원리로 그 문제를 해결하는지 설명했습니다.",
-          "I assessed whether the mechanisms could produce the intended motions. Our team built prototypes for selected ideas and compared their cleaning performance under the same conditions. In our final presentation, we explained the user need behind each feature and how the proposed mechanism would address it."
+          "제가 각 기구의 구현 가능성을 검토한 뒤, 팀은 일부 아이디어를 시제품으로 만들었습니다. 저는 시제품의 청소 성능을 같은 조건에서 비교할 수 있도록 시험 장치를 직접 제작하고 시험을 진행했습니다. 최종 발표에서는 사용자가 겪는 불편과 이를 해결하기 위해 제안한 기구의 작동 원리를 설명했습니다.",
+          "I checked whether each mechanism could produce the intended motion. Our team built prototypes for selected ideas. I built the test rig and ran the cleaning tests under the same conditions so we could compare the results. In our final presentation, we explained how each mechanism addressed a problem users had reported."
         ],
         []
       ]

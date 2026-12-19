@@ -160,6 +160,7 @@ body:has(.detail) footer{border-top:1px solid var(--line)}
 .frame img{position:absolute;width:100%;height:100%;object-fit:contain}
 .frame[data-file=h17]{aspect-ratio:4/3}
 .g1 .frame,.g2 .frame,.compare .frame{aspect-ratio:1.4;max-height:480px}
+.detail .frame[data-file=samsungEntrance]{aspect-ratio:1080/640;max-height:none}
 .g2 .frame{aspect-ratio:.9}
 .frame:is([data-file=arm],[data-file=wrist],[data-file=clamp],[data-file^=cargo],[data-file^=fence],[data-file=transport]){aspect-ratio:1.28}
 .frame:is([data-file=arm],[data-file=wrist],[data-file=clamp]){background:#b2b2b2}
