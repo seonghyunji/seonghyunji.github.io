@@ -8,7 +8,7 @@ const projects = [
       "길이 조절형 펜스로봇",
       "Mobile robot with an extendable barrier"
     ],
-    "cover": "fence",
+    "cover": "fenceExtended",
     "date": "2022.09 — 2022.12",
     "summary": [
       "행사장에서 원하는 위치로 이동한 뒤 양쪽으로 펼쳐지는 펜스로봇의 프레임과 직선 구동부를 설계했습니다.",
@@ -338,7 +338,7 @@ const projects = [
       "라인트레이싱 로봇",
       "Compact line-following robot"
     ],
-    "cover": "lineProfile",
+    "cover": ["lineLit", "lineModel"],
     "date": "2022.09 — 2022.12",
     "summary": [
       "두 바퀴 사이에 기판과 구동부를 배치하고, 차체 그림자를 피해 바닥 색을 읽도록 RGB 센서 고정부를 앞으로 연장했습니다.",
@@ -458,7 +458,7 @@ const projects = [
       "Desk-mounted 4-DOF assistive arm"
     ],
     "date": "2025.03 — 2025.06",
-    "cover": "armPen",
+    "cover": ["armPen", "arm"],
     "tags": [
       "CAD",
       "Link Design",
@@ -586,7 +586,7 @@ const projects = [
       "Mobile robot with LiDAR and a camera"
     ],
     "date": "2025.03 — 2025.06",
-    "cover": "mobileFrontCAD",
+    "cover": ["mobileBuilt", "mobileFrontCAD"],
     "tags": [
       "LiDAR",
       "Camera",
@@ -776,7 +776,7 @@ const projects = [
       "1.3 m 3D-printed humanoid"
     ],
     "date": "2025.03 — 2026.01",
-    "cover": "h246",
+    "cover": ["h246", "printedCAD"],
     "tags": [
       "SolidWorks",
       "3D Printing",
@@ -900,11 +900,6 @@ const projects = [
               "h85",
               "골반과 다리의 연결부",
               "Pelvis-to-leg connection"
-            ],
-            [
-              "h241",
-              "위에서 본 좌우 고관절 배치",
-              "Hip layout viewed from above"
             ]
           ]
         }
@@ -1025,6 +1020,11 @@ const projects = [
               "h220",
               "시험 프레임에 설치한 전신",
               "Full body on the test frame"
+            ],
+            [
+              "h241",
+              "몸통 프레임 내부의 전자부품과 배선",
+              "Electronics and wiring inside the torso frame"
             ]
           ]
         }
@@ -1200,7 +1200,7 @@ const projects = [
       "Parallel gripper with swappable tips"
     ],
     "date": "2026.09 — 2026.12",
-    "cover": "open",
+    "cover": ["open", "grip"],
     "tags": [
       "SolidWorks",
       "Grasping",
@@ -1323,7 +1323,7 @@ const projects = [
     ],
     "date": "2026.08 —",
     "ongoing": true,
-    "cover": "legs",
+    "cover": ["legs", "v2"],
     "tags": [
       "SolidWorks",
       "2-DOF Ankle",

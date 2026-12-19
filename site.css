@@ -50,7 +50,13 @@ nav a[aria-current]{color:var(--accent);text-decoration:underline;text-underline
 .works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 40px}
 .photo{aspect-ratio:3/2;display:flex;overflow:hidden;gap:3px;border-radius:4px;background:var(--soft)}
 .photo img{width:0;flex:1;min-width:0;height:100%;object-fit:cover;transition:transform .35s}
-.w-mobile .photo img{object-position:center 58%}
+.w-cargo .photo img{object-position:center 10%}
+.w-arm .photo img:first-child{object-position:22% center}
+.w-arm .photo img:last-child{object-position:41% center}
+:is(.w-line,.w-printed,.w-gripper) .photo img:last-child{object-fit:contain;background:#fff;padding:2%}
+.w-line .photo img:last-child{background:#f8f8f6}
+.w-mobile .photo img:first-child{flex:.9}
+.w-mobile .photo img:last-child{object-position:58% center}
 .w-aluminum .photo{background:#fff;gap:0}
 .w-aluminum .photo img{object-fit:contain;padding:2% 0}
 .work-info{padding-top:19px}
@@ -67,7 +73,7 @@ time,.eyebrow{display:block;font-variant-numeric:tabular-nums;font-size:14px;let
 .work:is(:first-child,:last-child) h3{font-size:clamp(25px,2.45vw,33px)}
 .work:is(:first-child,:last-child) p{font-size:17px;margin-top:16px}
 .work:is(:first-child,:last-child) .photo{aspect-ratio:1.62}
-.w-fence .photo img{object-position:center 60%}
+.work.w-fence:first-child .photo{aspect-ratio:16/9}
 .history dl{margin-top:12px}
 .history dl>div{display:grid;grid-template-columns:140px auto;gap:12px;padding:6px 0;font-size:16px}
 .history dt{font-variant-numeric:tabular-nums;font-size:14px;color:var(--sub);padding-top:2px}
@@ -227,7 +233,8 @@ input{flex:1;min-width:0;border:0;outline:none;font:inherit;color:inherit;backgr
 [data-project=printed] .frame:is([data-file=printedCAD],[data-file=ideaPoster],[data-file=h35]){background:#fff}
 [data-project=printed] .frame[data-file=legAxes]{background:#c4c9d2;aspect-ratio:685/720}
 [data-project=printed] .gallery:has([data-file=legAxes]){grid-template-columns:1.27fr 1fr}
-[data-project=printed] .gallery:has([data-file=h241]){grid-template-columns:9fr 16fr}
+[data-project=printed] .shot:has([data-file=h85]){grid-column:1/-1;width:min(100%,320px);justify-self:center}
+[data-project=printed] .shot:has([data-file=h241]){grid-column:1/-1}
 [data-project=printed] .gallery:has([data-file=ideaPoster]) .frame{aspect-ratio:1/1.42}
 [data-project=printed] .demos{max-width:590px;margin-inline:auto}
 [data-project=printed] .demos video{aspect-ratio:9/16}
