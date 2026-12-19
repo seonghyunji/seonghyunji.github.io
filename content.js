@@ -1196,31 +1196,39 @@ const projects = [
     "cover": "samsung.png",
     "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "기구설계"],
     "summary": [
-      "디자인 전공 팀원들과 차세대 로봇청소기 콘셉트를 제안했습니다. 저는 각 기능에 필요한 기구를 설계하고 구현 가능성을 검토했습니다.",
-      "I developed a robot vacuum concept with design students. I designed the mechanisms and assessed whether the proposed features were feasible."
+      "산업디자인학부생 3명과 차세대 로봇청소기를 기획했습니다. 팀에서 유일한 로봇공학 전공자로서 기구설계와 기술 검토를 맡았습니다.",
+      "I worked with three industrial design students on a robot vacuum concept. As the team’s only robotics engineering student, I handled mechanical design and feasibility reviews."
     ],
     "lead": [
-      "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 저희 팀은 사용자가 청소할 때 겪는 불편을 조사하고, 이를 바탕으로 차세대 로봇청소기 콘셉트를 제안했습니다.",
-      "Our team studied the difficulties people faced while cleaning and proposed a next-generation robot vacuum concept. The project was a collaboration between Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division."
+      "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 산업디자인학부생 3명과 로봇공학과 학부생인 제가 한 팀을 이뤘습니다. 산업디자인 전공 교수님의 지도 아래 저희 네 명은 차세대 로봇청소기 콘셉트를 기획하고 제안했습니다.",
+      "Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division collaborated on this project. Under the guidance of an industrial design professor, three industrial design undergraduates and I developed a concept for a next-generation robot vacuum. I was the only robotics engineering student on our four-person team."
     ],
     "role": [
-      "콘셉트 공동 기획, 기구설계, 기술적 구현 가능성 검토",
-      "Concept development, mechanical design and feasibility assessment"
+      "기존 제품의 구조 조사, 하드웨어 구상·기구설계, 기술적 구현 가능성 검토",
+      "Mechanical engineer · Product research, mechanism design and feasibility assessment"
     ],
     "sections": [
       [
-        ["사용자 의견을 바탕으로 한 기획", "From user interviews to a design brief"],
+        ["청소 사각지대와 소음 조사", "Research on cleaning coverage and noise"],
         [
-          "팀에서 진행한 인터뷰와 기존 제품에 대한 사용자 의견을 바탕으로 청소 과정에서 불편이 생기는 상황을 정리했습니다. 저는 기존 로봇청소기의 구조와 작동 방식을 조사하고, 디자인 전공 팀원들과 어떤 기능이 그 불편을 줄일 수 있을지 논의했습니다.",
-          "We reviewed interviews and feedback on existing products to identify where people ran into problems while cleaning. I studied how existing robot vacuums worked and discussed possible features with the design students on our team."
+          "저희 팀은 사용자 인터뷰와 제품 후기에서 반복해서 언급된 불편을 정리했습니다. 저는 그중 청소 사각지대와 작동 소음에 주목했습니다. 기존 로봇청소기의 브러시 구조를 비교해 청소 범위를 넓히는 방식을 살펴보고, 소음을 줄이는 데 쓰이는 구조도 조사했습니다.",
+          "We reviewed user interviews and product feedback to identify recurring problems during and after cleaning. I compared brush designs to see how existing robot vacuums reach areas they might otherwise miss. I also researched mechanical approaches to reducing operating noise."
         ],
         []
       ],
       [
-        ["기구설계와 구현 가능성 검토", "Mechanical design and feasibility"],
+        ["디자인 아이디어를 기구로 옮기는 과정", "Turning design ideas into mechanisms"],
         [
-          "먼저 각 기능에 어떤 움직임이 필요한지 정리했습니다. 그 움직임을 만드는 기구를 설계한 뒤, 설계안을 바탕으로 제안한 기능을 실제로 구현할 수 있을지 검토했습니다.",
-          "I identified the motions each proposed feature required and designed mechanisms to produce them. I used those designs to assess whether each feature was technically feasible."
+          "디자인 전공 팀원들과 함께 구상한 기능을 로봇이 수행해야 할 동작으로 나눴습니다. 저는 동작마다 어떤 부품이 어느 방향으로 움직여야 하는지 정리한 뒤, 그 움직임을 만들 수 있도록 부품의 배치와 연결 구조를 설계했습니다.",
+          "As we developed ideas together, I broke each feature down into the movements the robot would need to make. I identified the parts required for each movement and designed how they would fit together and interact."
+        ],
+        []
+      ],
+      [
+        ["구현 가능성 검토와 시제품 시험", "Feasibility and prototype testing"],
+        [
+          "저는 설계안을 바탕으로 각 기능의 구현 가능성을 검토했습니다. 저희 팀은 일부 아이디어를 시제품으로 만들어 같은 조건에서 청소 결과를 비교했습니다. 최종 발표에서는 사용자에게 어떤 불편이 있었고, 제안한 기구가 어떤 원리로 그 문제를 해결하는지 설명했습니다.",
+          "I assessed whether the mechanisms could produce the intended motions. Our team built prototypes for selected ideas and compared their cleaning performance under the same conditions. In our final presentation, we explained the user need behind each feature and how the proposed mechanism would address it."
         ],
         []
       ]
