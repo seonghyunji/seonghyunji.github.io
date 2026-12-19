@@ -19,8 +19,8 @@ const projects = [
       "Design of the aluminum frame and extension mechanism"
     ],
     "lead": [
-      "행사장에서 통제 구간이 바뀔 때마다 여러 개의 펜스를 옮기는 수고를 줄이고 싶었습니다. 어드벤처디자인 1 수업에서 저희 팀은 앱으로 위치와 길이를 조절할 수 있는 펜스로봇을 제작했습니다.",
-      "Changing the layout of an event often means moving several barriers by hand. In Adventure Design I, our team built a mobile barrier that an operator can drive into position and extend using a phone app."
+      "행사장에서 통제 구간이 바뀔 때마다 여러 개의 펜스를 옮기는 수고를 줄이고 싶었습니다. 저희 팀은 앱으로 위치와 길이를 조절할 수 있는 펜스로봇을 제작했습니다.",
+      "Changing the layout of an event often means moving several barriers by hand. Our team built a mobile barrier that an operator can drive into position and extend using a phone app."
     ],
     "sections": [
       [
@@ -341,32 +341,32 @@ const projects = [
     "cover": ["lineLit", "lineModel"],
     "date": "2022.09 — 2022.12",
     "summary": [
-      "두 바퀴 사이에 기판과 구동부를 배치하고, 차체 그림자를 피해 바닥 색을 읽도록 RGB 센서 고정부를 앞으로 연장했습니다.",
-      "I fitted the electronics and drive components between the wheels and extended the RGB sensor mount to keep the sensing area clear of the chassis shadow."
+      "로봇을 최대한 작게 만들기 위해 두 바퀴 사이에 기판과 구동부를 모았습니다. 차체 전체를 직접 설계하고 아크릴 상·하판을 레이저로 절단해 조립했습니다.",
+      "I designed the entire chassis around the space between the wheels. To keep the robot compact, I stacked the electronics above the drive components and laser-cut the acrylic plates to fit."
     ],
     "role": [
-      "차체와 RGB 센서 고정부 설계·제작",
-      "Chassis and RGB sensor mount design and fabrication"
+      "차체 전체 설계, 아크릴 상·하판 레이저 커팅 및 조립, RGB 센서 고정부 설계·제작",
+      "Full chassis design, laser cutting and assembly of the acrylic plates, and design and fabrication of the RGB sensor mount"
     ],
     "lead": [
-      "하이멕 라트톤에서 주어진 코스를 빠르게 완주하는 것이 목표였습니다. 저는 차체를 최대한 작게 설계하면서도 바닥 색을 읽는 RGB 센서는 앞쪽으로 길게 뺐습니다.",
-      "For the HY-MEC line-following competition, our goal was to complete the course as quickly as possible. I kept the chassis compact but extended the RGB sensor beyond its front edge."
+      "바닥의 선을 따라 코스를 빠르게 완주하는 로봇을 만들었습니다. 차체 전체를 설계하면서 가장 신경 쓴 부분은 크기였습니다. 기판과 구동부는 두 바퀴 사이에 최대한 모으고, 바닥 색을 읽는 RGB 센서는 차체 그림자를 피하도록 앞쪽으로 뺐습니다.",
+      "Our goal was to follow a marked course at speed. I designed the entire chassis with a small footprint in mind. I packed the electronics and drive components between the wheels while keeping the RGB sensor out front, clear of the chassis shadow."
     ],
     "sections": [
       [
         [
-          "두 바퀴 사이의 공간 활용",
-          "A compact chassis"
+          "두 바퀴 사이에 모은 기판과 구동부",
+          "Fitting the electronics and drive between the wheels"
         ],
         [
-          "기판과 구동부 사이의 간격을 줄이고 아크릴 상판과 하판 사이에 부품을 배치했습니다. 조립할 때는 부품 위치를 그대로 두고 판의 뒤쪽만 일부 잘라냈습니다.",
-          "I reduced the gaps between the circuit boards and drive components and fitted them between the acrylic plates. During assembly, I trimmed the rear edge of the plate without moving the components."
+          "차체의 길이와 폭을 줄이기 위해 구동부 위에 제어 기판을 배치했습니다. 바퀴가 들어가는 자리는 상판 양옆을 파내고, 기판과 바퀴 사이에 남는 공간까지 활용해 상판의 외곽선을 정했습니다.",
+          "I placed the control board above the drive components to keep the chassis short and narrow. I shaped the top plate around the wheels, using the space between each wheel and the board for the frame."
         ],
         [
           [
             "lineModel",
-            "후면 가공 전의 CAD 모델",
-            "CAD model before trimming the rear edge"
+            "뒤쪽을 줄이기 전의 차체 설계",
+            "Chassis design before trimming the rear edge"
           ],
           [
             "lineTop",
@@ -391,6 +391,45 @@ const projects = [
               "lineRear",
               "후면 기판과 전원 커넥터",
               "Rear board and power connector"
+            ]
+          ]
+        }
+      ],
+      [
+        [
+          "아크릴 상·하판 레이저 커팅과 조립",
+          "Laser cutting and assembling the acrylic chassis"
+        ],
+        [
+          "상판과 하판의 외곽선부터 기판과 지지대를 고정할 구멍의 위치까지 직접 설계했습니다. 레이저 커팅기로 아크릴 두 장을 잘라 조립한 뒤, 부품 위치를 바꾸지 않고도 더 줄일 수 있는 부분을 찾아 판 뒤쪽을 잘라냈습니다.",
+          "I designed both acrylic plates, including the outlines and the mounting holes for the circuit board and standoffs. I cut the plates with a laser cutter and assembled the chassis. Once I could see how the parts fit, I trimmed the rear edge to shorten the chassis without moving any components."
+        ],
+        [
+          [
+            "lineFront",
+            "차체 정면과 센서 고정부",
+            "Front view of the acrylic plates and sensor mount"
+          ],
+          [
+            "lineStack",
+            "구동부 위에 배치한 기판",
+            "Side view of the board above the drive assembly"
+          ]
+        ],
+        false,
+        null,
+        {
+          "title": ["배선 후 상판과 후면 보기 · 사진 2장", "Wired chassis from above and behind · 2 photos"],
+          "images": [
+            [
+              "lineWiring",
+              "상판 위의 기판과 배선 경로",
+              "Board placement and wiring on the top plate"
+            ],
+            [
+              "linePower",
+              "후면에 세운 전원 기판",
+              "Power board mounted vertically at the rear"
             ]
           ]
         }
@@ -473,8 +512,8 @@ const projects = [
       "Mechanical design of the full assembly, motor wiring and soldering"
     ],
     "lead": [
-      "책상에서 작업하다가 펜이 필요할 때 손짓으로 건네받을 수 있도록, 어드벤처디자인 2 수업에서 6명이 함께 비서 로봇팔을 제작했습니다. 저는 필요한 동작과 예산을 고려해 4자유도 구조를 선택하고 클램프부터 그리퍼까지 설계했습니다.",
-      "Our six-person team built an assistive arm for Adventure Design II so a person working at a desk could request a pen with a hand gesture. I chose a four-axis layout to fit the tasks and budget and designed the hardware from the desk clamp to the gripper."
+      "저희 팀 여섯 명은 책상에서 작업하는 사람이 손짓으로 펜을 건네받을 수 있도록 비서 로봇팔을 제작했습니다. 저는 필요한 동작과 예산을 고려해 4자유도 구조를 선택하고 클램프부터 그리퍼까지 설계했습니다.",
+      "Our six-person team built an assistive arm so a person working at a desk could request a pen with a hand gesture. I chose a four-axis layout to fit the tasks and budget and designed the hardware from the desk clamp to the gripper."
     ],
     "sections": [
       [
@@ -601,8 +640,8 @@ const projects = [
       "Design of the chassis, camera mast and LiDAR mount"
     ],
     "lead": [
-      "로봇공학입문설계 수업에서 세 명이 함께 장애물을 피하며 사람을 따라가는 이동로봇을 제작했습니다. 저는 기구 설계를 전담하고, 두 팀원은 주행과 사람 추적 소프트웨어를 개발했습니다.",
-      "In our introductory robotics design course, three of us built a mobile robot to follow a person and avoid obstacles. I handled the mechanical design, and my teammates developed the navigation and tracking software."
+      "세 명이 함께 장애물을 피하며 사람을 따라가는 이동로봇을 제작했습니다. 저는 기구 설계를 전담하고, 두 팀원은 주행과 사람 추적 소프트웨어를 개발했습니다.",
+      "Three of us built a mobile robot to follow a person and avoid obstacles. I handled the mechanical design, and my teammates developed the navigation and tracking software."
     ],
     "sections": [
       [

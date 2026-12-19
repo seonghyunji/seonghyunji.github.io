@@ -265,8 +265,8 @@ input{flex:1;min-width:0;border:0;outline:none;font:inherit;color:inherit;backgr
  [data-project=printed] .demos{grid-template-columns:1fr;max-width:300px}
 }
 [data-project=line] .frame{aspect-ratio:4/3;background:#f7f8f5}
-[data-project=line] .frame:is([data-file=line],[data-file=lineLit]){aspect-ratio:3/4}
-[data-project=line] .gallery:has([data-file=lineLit]){max-width:600px;margin-inline:auto}
+[data-project=line] .gallery:has(:is([data-file=lineLit],[data-file=lineFront],[data-file=lineWiring])){max-width:600px;margin-inline:auto}
+[data-project=line] .gallery:has(:is([data-file=lineLit],[data-file=lineFront],[data-file=lineWiring])) .frame{aspect-ratio:3/4;max-height:none}
 [data-project=arm] .frame{aspect-ratio:1.54}
 [data-project=arm] .frame[data-file=armCAD]{background:#fafafa}
 [data-project=arm] .frame[data-file=arm] img{object-fit:cover}
@@ -308,7 +308,7 @@ input{flex:1;min-width:0;border:0;outline:none;font:inherit;color:inherit;backgr
 @media(max-width:590px){
 
  [data-project=gripper] .g4 .shot:first-child{grid-column:auto}
- [data-project=line] .gallery:not(:has([data-file=lineLit])){grid-template-columns:1fr}
+ [data-project=line] .gallery:has(:is([data-file=lineModel],[data-file=lineSide],[data-file=lineMount])){grid-template-columns:1fr}
 
 }
 
