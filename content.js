@@ -15,8 +15,8 @@ const projects = [
       "I designed the frame and linear drive for a mobile crowd barrier that extends on both sides."
     ],
     "role": [
-      "Fusion 360으로 알루미늄 프레임과 펜스 확장 기구 설계",
-      "Aluminum frame and extension mechanism design in Fusion 360"
+      "알루미늄 프레임과 펜스 확장 기구 설계",
+      "Design of the aluminum frame and extension mechanism"
     ],
     "lead": [
       "행사장에서 통제 구간이 바뀔 때마다 여러 개의 펜스를 옮기는 수고를 줄이고 싶었습니다. 어드벤처디자인 1 수업에서 저희 팀은 앱으로 위치와 길이를 조절할 수 있는 펜스로봇을 제작했습니다.",
@@ -99,8 +99,8 @@ const projects = [
           "Two-robot deployment simulation"
         ],
         [
-          "두 대가 나란히 이동한 뒤 서로 간격을 벌리고 양쪽 프레임을 펼쳐 하나의 긴 펜스를 이루는 과정을 CAD로 표현했습니다.",
-          "This CAD simulation shows two robots moving together, spacing themselves apart and extending their frames to form one continuous barrier."
+          "시뮬레이션에서 두 대의 로봇이 나란히 이동하다가 간격을 벌리고, 양쪽 프레임을 펼쳐 하나의 긴 펜스를 만듭니다.",
+          "This simulation shows two robots moving together, spacing themselves apart and extending their frames to form one continuous barrier."
         ],
         [],
         false,
@@ -134,8 +134,8 @@ const projects = [
       "I designed a wheel gripper and a mobile chassis. The prototype lifted a box and, in a separate test, followed a line through an intersection."
     ],
     "role": [
-      "Fusion 360 기구 설계, 아크릴 가공 도면(DXF)과 3D 프린팅 모델(STL) 제작",
-      "Mechanical design in Fusion 360, DXF drawings for acrylic cutting and STL models for 3D printing"
+      "차체와 바퀴형 그리퍼 설계, 아크릴 가공 도면(DXF)과 3D 프린팅 모델(STL) 제작",
+      "Chassis and wheel gripper design, DXF drawings for acrylic cutting and STL models for 3D printing"
     ],
     "lead": [
       "기초로봇공학실험에서 상자를 집어 지정된 지점까지 옮기는 로봇을 설계했습니다. 차체 아래의 바퀴는 주행에 쓰고, 앞쪽에 달린 바퀴 한 쌍은 상자를 잡고 들어 올리는 데 사용했습니다.",
@@ -209,8 +209,8 @@ const projects = [
           [
             "cargoMotion",
             "cargoMotion",
-            "CAD로 본 상자 인양 동작",
-            "Box lift in CAD"
+            "상자를 들어 올리는 그리퍼의 동작 · 시뮬레이션",
+            "Simulation of the gripper lifting a box"
           ],
           [
             null,
@@ -593,12 +593,12 @@ const projects = [
       "Differential Drive"
     ],
     "summary": [
-      "Fusion 360으로 차체 전체와 센서 고정부를 설계했습니다. 주행 중 카메라의 흔들림을 줄이려고 넓은 지지대를 시험한 뒤, 무게를 고려해 가느다란 기둥을 채택했습니다.",
-      "I designed the chassis and sensor mounts in Fusion 360. After testing a wide camera support for vibration control, I chose a slimmer mast to reduce weight."
+      "이동로봇의 차체와 센서 고정부를 설계했습니다. 카메라 흔들림을 줄이기 위해 폭이 넓은 지지대를 시험한 뒤, 무게를 줄이려고 가느다란 기둥으로 바꿨습니다.",
+      "I designed the chassis and sensor mounts. I tested a wide camera support to reduce vibration, then switched to a slimmer mast to save weight."
     ],
     "role": [
-      "차체 전체와 카메라 지지대, 라이다 고정부의 기구 설계 · Fusion 360",
-      "Mechanical design of the entire chassis, camera mast and LiDAR mount in Fusion 360"
+      "차체, 카메라 지지대, 라이다 고정부 설계",
+      "Design of the chassis, camera mast and LiDAR mount"
     ],
     "lead": [
       "로봇공학입문설계 수업에서 세 명이 함께 장애물을 피하며 사람을 따라가는 이동로봇을 제작했습니다. 저는 기구 설계를 전담하고, 두 팀원은 주행과 사람 추적 소프트웨어를 개발했습니다.",
@@ -611,8 +611,8 @@ const projects = [
           "Placing the two sensors"
         ],
         [
-          "라이다는 주변 장애물을 감지하도록 차체 중앙에 고정했습니다. 카메라는 사람의 상체가 시야에 들어오도록 차체 가장자리에 세운 기둥 위에 장착했습니다. 팀원들은 카메라 영상에서 MediaPipe Pose로 양쪽 어깨와 골반의 위치를 추적했습니다.",
-          "I mounted the LiDAR at the center of the chassis to scan nearby obstacles. I raised the camera on a mast at the edge of the chassis to keep a person’s upper body in view. My teammates used MediaPipe Pose to track the person’s shoulders and hips."
+          "라이다는 주변 장애물을 감지하도록 차체 중앙에 고정했습니다. 카메라는 사람의 상체가 시야에 들어오도록 차체 가장자리에 세운 기둥 위에 장착했습니다. 팀원들은 카메라 영상에서 사람의 양쪽 어깨와 골반 위치를 추적했습니다.",
+          "I mounted the LiDAR at the center of the chassis to scan nearby obstacles. I raised the camera on a mast at the edge of the chassis to keep a person’s upper body in view. My teammates tracked the person’s shoulders and hips in the camera feed."
         ],
         [
           [
@@ -737,7 +737,7 @@ const projects = [
           "Indoor obstacle avoidance tests"
         ],
         [
-          "팀은 상자와 가림판을 놓은 실내 코스에서 두 가지 장애물 회피 방식을 시험했습니다. 첫 번째 영상은 Nav2를 사용한 주행이고, 두 번째는 장애물 사이의 빈 공간을 찾아 방향을 정하는 FGM 방식의 주행입니다.",
+          "팀은 상자와 가림판을 놓은 실내 코스에서 두 가지 장애물 회피 방식을 시험했습니다. 첫 번째 영상은 Nav2 주행 시험입니다. 두 번째 영상에서는 로봇이 장애물 사이의 빈 공간을 찾아 방향을 정하는 FGM 방식으로 주행합니다.",
           "Our team tested two navigation approaches on indoor courses marked out with boxes and partitions. The first clip shows a Nav2 trial. The second shows the robot steering toward gaps between obstacles using the Follow the Gap Method (FGM)."
         ],
         [],
@@ -778,17 +778,16 @@ const projects = [
     "date": "2025.03 — 2026.01",
     "cover": ["h246", "printedCAD"],
     "tags": [
-      "SolidWorks",
       "3D Printing",
       "ROBSTRIDE02"
     ],
     "summary": [
-      "SolidWorks로 1.3 m 휴머노이드의 전신 기구를 설계했습니다. 한쪽 다리부터 시험한 뒤 양쪽 다리와 상체를 조립하고, 반복 파손된 발목 브래킷과 링크 로드의 설계를 변경했습니다.",
-      "I designed a 1.3 m humanoid in SolidWorks. I started with a single leg and revised the ankle brackets and linkage rods after repeated failures."
+      "1.3 m 휴머노이드의 전신 기구를 설계했습니다. 시험 중 발목 브래킷과 링크 로드가 반복해서 부러져 브래킷을 두껍게 만들고 속이 빈 로드를 알루미늄 중실봉으로 바꿨습니다.",
+      "I designed the full mechanical structure of a 1.3 m humanoid. After repeated failures during testing, I thickened the ankle brackets and replaced the hollow linkage rods with solid aluminum rods."
     ],
     "role": [
-      "전신 기구 설계, 부품 선정 및 조립 참여 · SolidWorks",
-      "Full-body mechanical design in SolidWorks, component selection and assembly"
+      "전신 기구 설계, 부품 선정 및 조립 참여",
+      "Full-body mechanical design, component selection and assembly"
     ],
     "lead": [
       "3D 프린팅 부품과 알루미늄 프로파일을 조합해 보행과 양팔 동작을 시험할 수 있는 휴머노이드를 만들었습니다. 다리 하나에 고관절 3축, 무릎 1축, 발목 1축을 배치하고 양팔에는 각각 4개의 자유도를 두었습니다.",
@@ -1195,18 +1194,18 @@ const projects = [
     ],
     "date": "2025.11 — 2026.06",
     "cover": "samsung.png",
-    "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "SolidWorks", "기구설계"],
+    "tags": ["Industry-Academia Collaboration", "Robot Vacuum Cleaner", "기구설계"],
     "summary": [
-      "디자인 전공 팀원들과 로봇청소기 콘셉트를 제안하고, 각 기능을 구현할 기구를 SolidWorks로 설계했습니다.",
-      "I worked with design students on a robot vacuum concept and used SolidWorks to design mechanisms for the proposed features."
+      "디자인 전공 팀원들과 차세대 로봇청소기 콘셉트를 제안했습니다. 저는 각 기능에 필요한 기구를 설계하고 구현 가능성을 검토했습니다.",
+      "I developed a robot vacuum concept with design students. I designed the mechanisms and assessed whether the proposed features were feasible."
     ],
     "lead": [
       "한양대학교 ERICA FFD Lab과 삼성전자 CX사업부가 함께 진행한 산학협력 프로젝트입니다. 저희 팀은 사용자가 청소할 때 겪는 불편을 조사하고, 이를 바탕으로 차세대 로봇청소기 콘셉트를 제안했습니다.",
       "Our team studied the difficulties people faced while cleaning and proposed a next-generation robot vacuum concept. The project was a collaboration between Hanyang University ERICA’s FFD Lab and Samsung Electronics’ CX Division."
     ],
     "role": [
-      "콘셉트 공동 기획, SolidWorks 기구설계, 기술적 구현 가능성 검토",
-      "Concept development, mechanical design in SolidWorks and feasibility assessment"
+      "콘셉트 공동 기획, 기구설계, 기술적 구현 가능성 검토",
+      "Concept development, mechanical design and feasibility assessment"
     ],
     "sections": [
       [
@@ -1220,8 +1219,8 @@ const projects = [
       [
         ["기구설계와 구현 가능성 검토", "Mechanical design and feasibility"],
         [
-          "제안한 기능이 작동하려면 어떤 움직임이 필요한지 정리하고, 그 움직임을 만드는 기구를 SolidWorks로 설계했습니다. 설계안을 바탕으로 각 기능을 실제로 구현할 수 있는지 검토했습니다.",
-          "I identified the motions each proposed feature required and designed mechanisms in SolidWorks to produce them. I used those designs to assess whether each feature was technically feasible."
+          "먼저 각 기능에 어떤 움직임이 필요한지 정리했습니다. 그 움직임을 만드는 기구를 설계한 뒤, 설계안을 바탕으로 제안한 기능을 실제로 구현할 수 있을지 검토했습니다.",
+          "I identified the motions each proposed feature required and designed mechanisms to produce them. I used those designs to assess whether each feature was technically feasible."
         ],
         []
       ]
@@ -1246,7 +1245,6 @@ const projects = [
     "date": "2026.09 — 2026.12",
     "cover": ["open", "grip"],
     "tags": [
-      "SolidWorks",
       "Grasping",
       "Prototyping"
     ],
@@ -1255,8 +1253,8 @@ const projects = [
       "I designed a parallel gripper with replaceable fingertips. We mounted it on ALICE-M1 to pick up and move both upright and horizontal cans."
     ],
     "role": [
-      "SolidWorks 기구 설계, 시제품 제작·조립 및 파지 시험 참여",
-      "Mechanical design in SolidWorks, prototype fabrication, assembly and grasp testing"
+      "그리퍼 기구 설계, 시제품 제작·조립 및 파지 시험 참여",
+      "Gripper design, prototype fabrication, assembly and grasp testing"
     ],
     "lead": [
       "좁은 공간에서 물체를 집기 위해 그리퍼의 외곽 폭을 줄이고, 두 팁이 열리고 닫히는 동안 파지면이 평행을 유지하도록 링크를 설계했습니다. 완성한 그리퍼를 ALICE-M1의 양팔에 장착해 캔을 집어 옮기는 시험을 진행했습니다.",
@@ -1287,7 +1285,7 @@ const projects = [
         false,
         null,
         {
-          "title": ["SolidWorks 설계 모델과 시제품 상세", "SolidWorks models and prototype details"],
+          "title": ["그리퍼 설계 모델과 시제품 상세", "Gripper models and prototype details"],
           "images": [
             ["grip", "그리퍼 전체 조립 모델", "Full gripper assembly"],
             ["tips", "팁 홀더와 링크 배치", "Fingertip holders and links"],
@@ -1369,7 +1367,6 @@ const projects = [
     "ongoing": true,
     "cover": ["legs", "v2"],
     "tags": [
-      "SolidWorks",
       "2-DOF Ankle",
       "Parallel Linkage"
     ],
