@@ -14,7 +14,7 @@ const icon=name=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[n
 const github='https://github.com/seonghyunji',email='yy1526ach@hanyang.ac.kr';
 const label=x=>`<div class="eyebrow">${x}</div>`;
 const btn=(key,name,hint,cls='')=>`<button class="ib ${cls}" data-act="${key}" aria-label="${hint}" title="${hint}">${icon(name)}</button>`;
-const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=12">${icon('download')}${t('영문 CV','Download CV')}</a>`;
+const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=13">${icon('download')}${t('영문 CV','Download CV')}</a>`;
 const git=()=>`<a class="ib git" aria-label="GitHub" title="GitHub" href="${github}" target="_blank" rel="noopener">${icon('github')}</a>`;
 const date=p=>p.date+(p.ongoing?t(' 현재',' Present'):'');
 const shot=(photo,j)=>`<button class="shot" aria-label="${photo[1+Number(en)]}" data-photo="${j}"><span class="frame" data-file="${photo[0]}"><img loading="lazy" src="${src(photo[0])}" alt="${photo[1+Number(en)]}">${icon('plus')}</span><span>${photo[1+Number(en)]}</span></button>`;
@@ -97,7 +97,6 @@ function home(){
     <h3 id="skills-title">${icon('laptop')}Skills &amp; Techniques</h3>
     <ul>
      <li>SolidWorks, Fusion 360, AutoCAD</li>
-     <li>SolidWorks URDF Exporter</li>
      <li>ROS 2</li>
      <li>${t('3D 프린팅','3D printing')}</li>
      <li>${t('레이저 커팅','Laser cutting')}</li>
