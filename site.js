@@ -3,6 +3,7 @@ const get=k=>{try{return localStorage.getItem('sj-'+k)}catch{}},save=(k,v)=>{try
 let en=get('pine-lang')==='en', dark=get('pine-mode')==='dark',photos=[],current=0;
 const t=(a,b)=>en?b:a, tr=a=>a[+en], num=i=>String(i+1).padStart(2,'0'), src=k=>'assets/'+k+(k.endsWith('.png')?'':'.webp');
 const paths={
+laptop:'M4 16V5h16v11M2 16h20l-1 3H3zM10 16h4',
 search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',arrow:'M4 12h16m-6-6 6 6-6 6',up:'M6 18 18 6M6 6h12v12',down:'M12 3v16m-6-6 6 6 6-6',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',back:'M21 12H4l6-6M4 12l6 6',
 moon:'M21 14A9.4 9.4 0 0 1 10 3 9 9 0 1 0 21 14Z',sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M18 18l1 1M5 19l1-1M18 6l1-1',close:'M5 5l14 14M19 5 5 19',menu:'M3 6h18M3 12h18M3 18h18',plus:'M12 4v16M4 12h16',mail:'M3 5h18v14H3zM3 6l9 7 9-7',
 github:'M9 21.6V18c-3 .8-3.8-1.4-3.8-1.4-.5-1.2-1.2-1.6-1.2-1.6M15 21.6v-3.2q0-1.5-.9-2.2c3-.4 5.9-1.4 5.9-6a4.9 4.9 0 0 0-1.4-3.5 4.5 4.5 0 0 0-.1-3.5c-1.4-.4-3.7 1.1-3.7 1.1a12 12 0 0 0-5.6 0S6.8 2.8 5.5 3.2a4.5 4.5 0 0 0-.1 3.5A4.9 4.9 0 0 0 4 10.2c0 4.6 2.8 5.6 5.9 6Q9 17 9 18',
@@ -13,7 +14,7 @@ const icon=name=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[n
 const github='https://github.com/seonghyunji',email='yy1526ach@hanyang.ac.kr';
 const label=x=>`<div class="eyebrow">${x}</div>`;
 const btn=(key,name,hint,cls='')=>`<button class="ib ${cls}" data-act="${key}" aria-label="${hint}" title="${hint}">${icon(name)}</button>`;
-const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=10">${icon('download')}${t('영문 CV','Download CV')}</a>`;
+const cv=()=>`<a class="cta outline" download="SeongHyun_Ji_CV.pdf" href="SeongHyun_Ji_CV.pdf?v=11">${icon('download')}${t('영문 CV','Download CV')}</a>`;
 const git=()=>`<a class="ib git" aria-label="GitHub" title="GitHub" href="${github}" target="_blank" rel="noopener">${icon('github')}</a>`;
 const date=p=>p.date+(p.ongoing?t(' 현재',' Present'):'');
 const shot=(photo,j)=>`<button class="shot" aria-label="${photo[1+Number(en)]}" data-photo="${j}"><span class="frame" data-file="${photo[0]}"><img loading="lazy" src="${src(photo[0])}" alt="${photo[1+Number(en)]}">${icon('plus')}</span><span>${photo[1+Number(en)]}</span></button>`;
@@ -81,7 +82,6 @@ function work(p){
 }
 function home(){
  const rows=items=>`<dl>${items.map(([when,what])=>`<div><dt>${when}</dt><dd>${what}</dd></div>`).join('')}</dl>`;
- const tools=(name,list)=>`<div class="tools"><h4>${name}</h4><ul>${list.map(item=>`<li>${item}</li>`).join('')}</ul></div>`;
  $('main').innerHTML=`
  <section class="major" id="profile"><div class="wrap hero">
   <div class="identity"><div class="kicker">Project Portfolio</div>
@@ -93,11 +93,18 @@ function home(){
   <div class="bio">
    <p>${t('휴머노이드가 걷거나 협동로봇이 물체를 집을 때, 모터의 위치와 관절 구조에 따라 움직임이 어떻게 달라지는지에 관심이 있습니다.','I’m interested in how motor placement and joint geometry shape the way robots move, especially how humanoids walk and how collaborative robots grasp and move objects.')}</p>
    <p>${t('1.3 m 휴머노이드의 전신 기구를 설계하고 팀원들과 함께 조립했습니다. 지금은 알루미늄 프레임과 2자유도 발목을 적용한 후속 모델의 하체를 조립하고 있습니다.','I designed the mechanical structure of a 1.3 m humanoid and helped assemble it with my team. I’m now assembling the lower body of its successor, with a machined aluminum frame and a two-axis ankle.')}</p>
-   <div id="skills"><h3>Tools &amp; skills</h3>
-    ${tools(t('기구설계','Design'),['SolidWorks','Fusion 360','AutoCAD'])}
-    ${tools(t('제작','Fabrication'),en?['3D printing','Assembly','Wiring','Soldering']:['3D 프린팅','기구 조립','배선','납땜'])}
-    ${tools(t('로봇 모델링','Robot modeling'),['SolidWorks URDF Exporter',t('조인트 및 회전축 설정','Joint and axis setup'),t('ROS 2 기초','ROS 2 basics')])}
-   </div>
+   <section id="skills" aria-labelledby="skills-title">
+    <h3 id="skills-title">${icon('laptop')}Skills &amp; Techniques</h3>
+    <ul>
+     <li>SolidWorks, Fusion 360, AutoCAD</li>
+     <li>SolidWorks URDF Exporter <span>${t('관절 및 회전축 설정','Joint and axis setup')}</span></li>
+     <li>ROS 2 Humble</li>
+     <li>${t('3D 프린팅','3D printing')}</li>
+     <li>${t('레이저 커팅','Laser cutting')} <span>${t('아크릴 부품 제작','Acrylic parts')}</span></li>
+     <li>${t('CNC 가공 외주 의뢰','Ordering CNC-machined parts from suppliers')}</li>
+     <li>${t('기구 조립, 배선 및 납땜','Mechanical assembly, wiring and soldering')}</li>
+    </ul>
+   </section>
   </div>
  </div></section>
  <section class="major" id="projects"><div class="wrap">
