@@ -1,4 +1,4 @@
-// Project order follows completion dates. For tied dates, keep the Notion table order.
+// Keep the Notion table order for projects with the same completion date.
 const projects = [
   {
     "id": "fence",
@@ -1490,3 +1490,7 @@ const projects = [
     ]
   }
 ];
+
+// Dates use YYYY.MM — YYYY.MM. An open end date means work is ongoing.
+const endMonth = project => project.date.split('—')[1]?.trim() || '9999.12';
+projects.sort((a, b) => endMonth(b).localeCompare(endMonth(a)));
